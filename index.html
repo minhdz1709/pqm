@@ -1,0 +1,3138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trắc nghiệm KTCT Mác - Lênin (Đủ 100 Câu)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.45);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(100, 116, 139, 0.65);
+    }
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-in {
+      animation: fadeSlideIn 0.25s ease-out forwards;
+    }
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 min-h-screen flex flex-col overflow-x-hidden">
+
+  <!-- ========================================================= -->
+  <!-- HEADER: THANH ĐIỀU HƯỚNG RESPONSIVE CHO MOBILE & DESKTOP  -->
+  <!-- ========================================================= -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-xs">
+    <div class="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 py-2 sm:py-0 sm:h-16 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2">
+      <!-- Hàng 1 trên mobile (Bên trái trên desktop): Logo + Tên + Nút tiện ích -->
+      <div class="flex items-center justify-between w-full sm:w-auto sm:flex-1 min-w-0 gap-2">
+        <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-600 text-white flex items-center justify-center font-extrabold text-xs sm:text-base shadow-md shrink-0">
+            100
+          </div>
+          <div class="min-w-0">
+            <h1 class="font-extrabold text-xs sm:text-base lg:text-lg text-slate-900 dark:text-white truncate">
+              Trắc nghiệm KTCT Mác - Lênin
+            </h1>
+            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">
+              Đủ 100 câu chuẩn cuối kỳ • Chương 2 – 6
+            </p>
+          </div>
+        </div>
+
+        <!-- Nút Lịch sử & Sáng/Tối hiển thị ngay góc phải trên mobile -->
+        <div class="flex sm:hidden items-center gap-1.5 shrink-0">
+          <button onclick="openHistoryModal()" title="Lịch sử làm bài"
+            class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </button>
+          <button onclick="toggleTheme()" title="Đổi giao diện Sáng / Tối"
+            class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+            <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg class="w-4 h-4 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Hàng 2 trên mobile (Giữa trên desktop): Thanh chuyển đổi 2 chế độ chiếm 100% chiều rộng trên mobile -->
+      <div class="grid grid-cols-2 sm:flex items-center bg-slate-100 dark:bg-slate-800 p-1 rounded-xl border border-slate-200 dark:border-slate-700 w-full sm:w-auto shrink-0">
+        <button id="btnModePractice" onclick="requestSwitchMode('practice')"
+          class="justify-center px-2.5 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-xs">
+          <span>📖</span>
+          <span>1. Ôn tập</span>
+        </button>
+        <button id="btnModeExam" onclick="requestSwitchMode('exam')"
+          class="justify-center px-2.5 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white">
+          <span>⏱️</span>
+          <span>2. Mô phỏng Thi thật</span>
+        </button>
+      </div>
+
+      <!-- Tiện ích Desktop (>= 640px) -->
+      <div class="hidden sm:flex items-center gap-2 shrink-0">
+        <button onclick="openHistoryModal()" title="Lịch sử làm bài"
+          class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors text-xs sm:text-sm font-semibold flex items-center gap-1.5">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span class="hidden lg:inline">Lịch sử</span>
+        </button>
+        <button onclick="toggleTheme()" title="Đổi giao diện Sáng / Tối"
+          class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+          <svg class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- MAIN CONTENT                                              -->
+  <!-- ========================================================= -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-2.5 sm:px-6 lg:px-8 py-3 sm:py-6">
+
+    <!-- ========================================================= -->
+    <!-- KHU VỰC 1: CHẾ ĐỘ ÔN TẬP (PRACTICE MODE)                  -->
+    <!-- ========================================================= -->
+    <section id="practiceSection" class="space-y-3 sm:space-y-5">
+      <!-- Bảng công cụ lọc, tìm kiếm & tiến độ (Thu gọn trên Mobile) -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-5 shadow-xs space-y-3 sm:space-y-4">
+
+        <!-- Thanh tóm tắt & Nút mở rộng Bộ lọc trên Mobile (< 768px) -->
+        <div class="flex md:hidden items-center justify-between gap-2">
+          <button type="button" onclick="toggleMobileFilters()"
+            class="flex-1 px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-xs font-bold flex items-center justify-between transition-colors">
+            <span class="flex items-center gap-1.5">
+              <span>🎛️</span>
+              <span>Bộ lọc & Tìm kiếm</span>
+              <span id="mobileActiveChapterTag" class="px-1.5 py-0.5 rounded-md bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-[10px]">Tất cả</span>
+            </span>
+            <span id="mobileFilterChevron" class="text-slate-500 transition-transform duration-200">▾</span>
+          </button>
+          <button type="button" onclick="shufflePracticeQuestions()"
+            class="px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs shrink-0 flex items-center gap-1">
+            <span>🔀</span>
+            <span>Đảo câu</span>
+          </button>
+        </div>
+
+        <!-- Khối chi tiết Bộ lọc (Mặc định ẩn trên Mobile, luôn hiện trên Desktop >= 768px) -->
+        <div id="practiceFilterBody" class="hidden md:block space-y-3 sm:space-y-4 pt-2 md:pt-0 border-t md:border-t-0 border-slate-100 dark:border-slate-800">
+          <!-- Hàng 1: Lọc chương, lọc trạng thái, tìm kiếm -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5 sm:gap-3">
+            <!-- Lọc theo Chương -->
+            <div class="md:col-span-4">
+              <label for="chapterFilter" class="block text-[11px] sm:text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-1">
+                Chuyên đề / Chương
+              </label>
+              <select id="chapterFilter" onchange="onPracticeFilterChange()"
+                class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="ALL">Tất cả 100 câu hỏi</option>
+                <option value="Chương 2">Chương 2: Hàng hóa - Thị trường (23 câu)</option>
+                <option value="Chương 3">Chương 3: Giá trị thặng dư (23 câu)</option>
+                <option value="Chương 4">Chương 4: Độc quyền & ĐQNN (13 câu)</option>
+                <option value="Chương 5">Chương 5: KTTT ĐH XHCN & Lợi ích KT (20 câu)</option>
+                <option value="Chương 6">Chương 6: CNH - HĐH & Hội nhập KTQT (21 câu)</option>
+              </select>
+            </div>
+
+            <!-- Lọc theo trạng thái làm bài -->
+            <div class="md:col-span-3">
+              <label for="statusFilter" class="block text-[11px] sm:text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-1">
+                Trạng thái câu hỏi
+              </label>
+              <select id="statusFilter" onchange="applyPracticeFilters(false)"
+                class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="ALL">Tất cả câu trong mục</option>
+                <option value="UNANSWERED">Chưa làm</option>
+                <option value="WRONG">Câu làm sai</option>
+                <option value="CORRECT">Câu làm đúng</option>
+              </select>
+            </div>
+
+            <!-- Ô tìm kiếm nhanh từ khóa -->
+            <div class="md:col-span-5">
+              <label for="practiceSearchInput" class="block text-[11px] sm:text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-1">
+                Tìm kiếm nhanh câu hỏi
+              </label>
+              <div class="relative">
+                <input type="text" id="practiceSearchInput" oninput="applyPracticeFilters(false)"
+                  placeholder="Nhập từ khóa (VD: thặng dư, độc quyền, FDI...)"
+                  class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pl-9 pr-8 py-2 text-xs sm:text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                <button id="btnClearSearch" onclick="clearPracticeSearch()" class="hidden absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 text-sm font-bold">
+                  ✕
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hàng 2: Chế độ hiển thị (Từng câu / Danh sách tất cả) & Tùy chọn Đảo câu -->
+          <div class="flex flex-wrap items-center justify-between gap-2.5 pt-2.5 border-t border-slate-100 dark:border-slate-800">
+            <!-- Chuyển đổi Từng câu / Tất cả câu -->
+            <div class="flex items-center gap-2 w-full sm:w-auto">
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 shrink-0">Hiển thị:</span>
+              <div class="grid grid-cols-2 sm:inline-flex flex-1 sm:flex-initial bg-slate-100 dark:bg-slate-800 p-1 rounded-xl border border-slate-200 dark:border-slate-700">
+                <button id="btnLayoutSingle" onclick="setPracticeLayout('single')"
+                  class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-xs transition-all text-center">
+                  🗂️ Từng câu
+                </button>
+                <button id="btnLayoutList" onclick="setPracticeLayout('list')"
+                  class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-center">
+                  📜 Tất cả câu
+                </button>
+              </div>
+            </div>
+
+            <!-- Đảo đáp án thông minh & Đảo thứ tự câu hỏi -->
+            <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+              <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 cursor-pointer text-xs font-semibold select-none text-slate-700 dark:text-slate-200 flex-1 sm:flex-initial justify-center">
+                <input type="checkbox" id="practiceShuffleOptions" onchange="rebuildPracticePool(false)" class="rounded text-indigo-600 focus:ring-indigo-500 w-4 h-4" />
+                <span>Đảo đáp án</span>
+              </label>
+              <button onclick="shufflePracticeQuestions()"
+                class="hidden md:flex px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition-all items-center gap-1.5">
+                <span>🔀</span>
+                <span>Đảo câu hỏi</span>
+              </button>
+              <button onclick="resetAllPracticeProgress()"
+                class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-semibold transition-all flex-1 sm:flex-initial text-center">
+                ↺ Làm lại từ đầu
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hàng 3: Thanh tiến độ trực tiếp (Gọn nhẹ trên Mobile) -->
+        <div class="pt-2 border-t border-slate-100 dark:border-slate-800">
+          <div class="flex flex-wrap items-center justify-between text-[11px] sm:text-sm mb-1.5 gap-1.5">
+            <div class="flex items-center gap-2.5 sm:gap-5">
+              <span class="font-medium text-slate-600 dark:text-slate-400">
+                Đã làm: <strong id="practiceProgressText" class="text-slate-900 dark:text-white">0/100</strong>
+              </span>
+              <span class="font-semibold text-emerald-600 dark:text-emerald-400">
+                ✅ <strong id="practiceCorrectCount">0</strong>
+              </span>
+              <span class="font-semibold text-rose-600 dark:text-rose-400">
+                ❌ <strong id="practiceWrongCount">0</strong>
+              </span>
+            </div>
+            <span id="practiceAccuracyText" class="text-[11px] sm:text-xs font-bold px-2.5 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300">
+              Chính xác: 0%
+            </span>
+          </div>
+          <div class="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+            <div id="practiceProgressBar" class="h-full bg-gradient-to-r from-indigo-500 via-blue-500 to-emerald-500 transition-all duration-300 rounded-full" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHẾ ĐỘ XEM 1: TỪNG CÂU (SINGLE CARD + GRID NAVIGATOR) -->
+      <div id="practiceSingleLayout" class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-start">
+        <!-- Cột trái: Thẻ câu hỏi hiện tại -->
+        <div class="lg:col-span-8 space-y-3 sm:space-y-4">
+          <div id="practiceQuestionCard" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 sm:p-7 shadow-xs animate-fade-in">
+            <!-- Render bằng JS -->
+          </div>
+
+          <!-- Thanh điều hướng tối ưu thao tác một tay trên Mobile -->
+          <div class="grid grid-cols-3 sm:flex items-center justify-between gap-2 sm:gap-3">
+            <button id="btnPracticePrev" onclick="navigatePractice(-1)"
+              class="justify-center px-3 sm:px-4 py-3 sm:py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs sm:text-sm font-bold transition-all disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1.5">
+              <span>←</span>
+              <span>Câu trước</span>
+            </button>
+
+            <div class="flex sm:hidden items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-extrabold text-slate-700 dark:text-slate-200 px-2 py-2.5">
+              <span id="mobilePracticeCounter">1 / 100</span>
+            </div>
+
+            <span class="text-xs text-slate-400 hidden sm:inline">
+              Phím tắt: <strong>A / B / C / D</strong> (hoặc <strong>1-4</strong>) để chọn • <strong>← / →</strong> chuyển câu
+            </span>
+
+            <button id="btnPracticeNext" onclick="navigatePractice(1)"
+              class="justify-center px-3 sm:px-5 py-3 sm:py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow-xs transition-all disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1.5">
+              <span>Câu sau</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Cột phải: Bảng điều hướng 100 câu -->
+        <div class="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 sm:p-5 shadow-xs lg:sticky lg:top-20">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-bold text-xs sm:text-sm text-slate-800 dark:text-slate-200">
+              Bảng câu hỏi (<span id="practiceGridCount">100</span>)
+            </h3>
+            <div class="flex items-center gap-2.5 text-[11px] text-slate-500">
+              <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-xs bg-emerald-500 inline-block"></i>Đúng</span>
+              <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-xs bg-rose-500 inline-block"></i>Sai</span>
+            </div>
+          </div>
+          <div id="practiceGrid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-6 gap-1.5 max-h-[300px] sm:max-h-[420px] overflow-y-auto pr-1">
+            <!-- Render bằng JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- CHẾ ĐỘ XEM 2: DANH SÁCH TẤT CẢ CÂU HỎI -->
+      <div id="practiceListLayout" class="hidden space-y-3 sm:space-y-4">
+        <!-- Render toàn bộ câu hỏi dạng danh sách cuộn bằng JS -->
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- KHU VỰC 2: CHẾ ĐỘ MÔ PHỎNG THI THẬT (EXAM SIMULATION)      -->
+    <!-- ========================================================= -->
+    <section id="examSection" class="hidden space-y-4 sm:space-y-6">
+
+      <!-- 2A. MÀN HÌNH CẤU HÌNH PHÒNG THI -->
+      <div id="examSetupView" class="max-w-3xl mx-auto bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-8 shadow-md animate-fade-in">
+        <div class="text-center space-y-2 mb-6">
+          <div class="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 text-2xl mb-1">
+            🎓
+          </div>
+          <h2 class="text-lg sm:text-2xl font-extrabold text-slate-900 dark:text-white">
+            Phòng Thi Mô Phỏng Cuối Kỳ (100 Câu)
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-xl mx-auto">
+            Hệ thống tự động xáo trộn ngẫu nhiên thứ tự câu hỏi mỗi lần vào thi, bấm giờ nghiêm ngặt, chấm điểm hệ 10 và phân tích lỗi sai theo từng chương sau khi nộp bài.
+          </p>
+        </div>
+
+        <div class="space-y-5 sm:space-y-6">
+          <!-- Chọn số lượng câu hỏi (20, 40, 60, 100) -->
+          <div>
+            <label class="block text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">
+              1. Chọn số lượng câu hỏi đề thi:
+            </label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3" id="examCountOptions">
+              <button type="button" data-count="20" onclick="selectExamConfig('count', 20)"
+                class="exam-count-btn p-3 sm:p-3.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center transition-all hover:border-indigo-400">
+                <div class="font-extrabold text-base sm:text-lg">20 câu</div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">Luyện nhanh</div>
+              </button>
+              <button type="button" data-count="40" onclick="selectExamConfig('count', 40)"
+                class="exam-count-btn p-3 sm:p-3.5 rounded-xl border-2 border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 text-center transition-all">
+                <div class="font-extrabold text-base sm:text-lg">40 câu</div>
+                <div class="text-[11px] sm:text-xs opacity-80">Chuẩn học phần</div>
+              </button>
+              <button type="button" data-count="60" onclick="selectExamConfig('count', 60)"
+                class="exam-count-btn p-3 sm:p-3.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center transition-all hover:border-indigo-400">
+                <div class="font-extrabold text-base sm:text-lg">60 câu</div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">Nâng cao</div>
+              </button>
+              <button type="button" data-count="100" onclick="selectExamConfig('count', 100)"
+                class="exam-count-btn p-3 sm:p-3.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center transition-all hover:border-indigo-400">
+                <div class="font-extrabold text-base sm:text-lg">100 câu</div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">Toàn bộ đề</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Chọn thời gian làm bài (25, 45, 60, 90 phút) -->
+          <div>
+            <label class="block text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">
+              2. Chọn thời gian làm bài:
+            </label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3" id="examTimeOptions">
+              <button type="button" data-time="25" onclick="selectExamConfig('time', 25)"
+                class="exam-time-btn p-3 sm:p-3.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center transition-all hover:border-indigo-400">
+                <div class="font-extrabold text-base sm:text-lg">25 phút</div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">20 câu</div>
+              </button>
+              <button type="button" data-time="45" onclick="selectExamConfig('time', 45)"
+                class="exam-time-btn p-3 sm:p-3.5 rounded-xl border-2 border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 text-center transition-all">
+                <div class="font-extrabold text-base sm:text-lg">45 phút</div>
+                <div class="text-[11px] sm:text-xs opacity-80">40 câu</div>
+              </button>
+              <button type="button" data-time="60" onclick="selectExamConfig('time', 60)"
+                class="exam-time-btn p-3 sm:p-3.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center transition-all hover:border-indigo-400">
+                <div class="font-extrabold text-base sm:text-lg">60 phút</div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">60 câu</div>
+              </button>
+              <button type="button" data-time="90" onclick="selectExamConfig('time', 90)"
+                class="exam-time-btn p-3 sm:p-3.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center transition-all hover:border-indigo-400">
+                <div class="font-extrabold text-base sm:text-lg">90 phút</div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">100 câu</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Tùy chọn xáo trộn -->
+          <div class="bg-slate-50 dark:bg-slate-800/70 rounded-xl p-3.5 sm:p-4 border border-slate-200 dark:border-slate-700 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <div class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-200">Tự động đảo ngẫu nhiên thứ tự câu hỏi</div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">Xáo trộn đề mới ngay khi bắt đầu thi và sau mỗi lần nộp bài</div>
+              </div>
+              <span class="px-2 py-1 rounded-lg bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold shrink-0">Mặc định bật</span>
+            </div>
+            <label class="flex items-center justify-between gap-2 cursor-pointer pt-2.5 border-t border-slate-200 dark:border-slate-700">
+              <div>
+                <div class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-200">Đảo thứ tự đáp án A / B / C / D thông minh</div>
+                <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">Giữ nguyên các phương án tham chiếu chữ cái ("Cả A, B, C", "Đáp án A và C đúng"...)</div>
+              </div>
+              <input type="checkbox" id="examShuffleOptions" class="w-5 h-5 rounded text-indigo-600 focus:ring-indigo-500 shrink-0" />
+            </label>
+          </div>
+
+          <button onclick="startNewExam()"
+            class="w-full py-3.5 sm:py-4 px-5 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-indigo-500/25 transition-all flex items-center justify-center gap-2">
+            <span>🚀</span>
+            <span>BẮT ĐẦU LÀM BÀI THI</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 2B. MÀN HÌNH ĐANG LÀM BÀI THI -->
+      <div id="examActiveView" class="hidden space-y-3 sm:space-y-5">
+        <!-- Thanh trạng thái phòng thi (Tối ưu mobile 1 hàng gọn) -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-xs flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-1 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-bold" id="examAttemptBadge">
+              Đề #1
+            </span>
+            <span class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium">
+              Đã làm: <strong id="examAnsweredCount" class="text-indigo-600 dark:text-indigo-400">0</strong>/<span id="examTotalCount">40</span>
+            </span>
+          </div>
+
+          <!-- Đồng hồ đếm ngược -->
+          <div id="examTimerBox" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono font-extrabold text-sm sm:text-lg text-slate-900 dark:text-white">
+            <span>⏳</span>
+            <span id="examTimerDisplay">45:00</span>
+          </div>
+
+          <button onclick="openSubmitConfirmModal()"
+            class="px-3.5 sm:px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-xs transition-all flex items-center gap-1.5">
+            <span>📩</span>
+            <span>Nộp bài</span>
+          </button>
+        </div>
+
+        <!-- Khu vực làm bài: Câu hỏi & Phiếu trả lời -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-start">
+          <div class="lg:col-span-8 space-y-3 sm:space-y-4">
+            <div id="examQuestionCard" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 sm:p-7 shadow-xs">
+              <!-- Render bằng JS -->
+            </div>
+
+            <div class="grid grid-cols-3 sm:flex items-center justify-between gap-2 sm:gap-3">
+              <button id="btnExamPrev" onclick="navigateExam(-1)"
+                class="justify-center px-3 sm:px-4 py-3 sm:py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs sm:text-sm font-bold transition-all disabled:opacity-40 flex items-center gap-1.5">
+                <span>←</span>
+                <span>Trước</span>
+              </button>
+
+              <button id="btnExamFlag" onclick="toggleExamFlag()"
+                class="justify-center px-2.5 sm:px-4 py-3 sm:py-2.5 rounded-xl border text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5">
+                <span>🚩</span>
+                <span id="btnExamFlagText" class="truncate">Cắm cờ</span>
+              </button>
+
+              <button id="btnExamNext" onclick="navigateExam(1)"
+                class="justify-center px-3 sm:px-5 py-3 sm:py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow-xs transition-all disabled:opacity-40 flex items-center gap-1.5">
+                <span>Tiếp</span>
+                <span>→</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Bảng phiếu trả lời trắc nghiệm -->
+          <div class="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 sm:p-5 shadow-xs lg:sticky lg:top-20 space-y-3 sm:space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-xs sm:text-sm text-slate-800 dark:text-slate-200">Phiếu trả lời trắc nghiệm</h3>
+              <span class="text-xs font-semibold text-amber-600 dark:text-amber-400" id="examFlaggedCountText">0 cắm cờ</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 text-[11px] text-slate-600 dark:text-slate-400 bg-slate-50 dark:bg-slate-800/60 p-2 rounded-xl">
+              <div class="flex items-center gap-1.5">
+                <span class="w-3 h-3 rounded-xs bg-indigo-600 inline-block"></span>
+                <span>Đã làm</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="w-3 h-3 rounded-xs bg-amber-400 inline-block"></span>
+                <span>Cắm cờ</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="w-3 h-3 rounded-xs border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 inline-block"></span>
+                <span>Chưa làm</span>
+              </div>
+            </div>
+
+            <div id="examNavigatorGrid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-1.5 max-h-[280px] sm:max-h-[380px] overflow-y-auto pr-1">
+              <!-- Render bằng JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2C. MÀN HÌNH KẾT QUẢ, THỐNG KÊ THEO CHƯƠNG & SỬA LỖI SAI -->
+      <div id="examResultView" class="hidden space-y-4 sm:space-y-6 animate-fade-in">
+        <!-- Thẻ tổng kết điểm số & hành động sau khi nộp bài -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-7 shadow-md space-y-5">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <!-- Điểm hệ 10 & Xếp loại -->
+            <div class="flex items-center gap-4">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-gradient-to-br from-indigo-600 to-blue-600 text-white flex flex-col items-center justify-center shadow-lg shrink-0">
+                <span id="resScore10" class="text-2xl sm:text-3xl font-extrabold leading-none">0.00</span>
+                <span class="text-[11px] font-semibold opacity-90 mt-1">THANG 10</span>
+              </div>
+              <div class="space-y-1.5 min-w-0">
+                <span id="resGradeBadge" class="inline-block px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-extrabold">
+                  Xếp loại: Đạt
+                </span>
+                <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+                  Kết quả bài thi mô phỏng
+                </h2>
+                <p id="resTimeTaken" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                  Thời gian hoàn thành: 0 phút 0 giây
+                </p>
+              </div>
+            </div>
+
+            <!-- Các nút thao tác sau khi nộp bài (Đảo câu thi lại / Luyện câu sai / Đổi cấu hình) -->
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button type="button" onclick="retakeShuffledExam()"
+                class="flex-1 sm:flex-initial justify-center px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow-xs transition-all flex items-center gap-1.5">
+                <span>🔀</span>
+                <span>Thi lại đề mới (Đã đảo câu)</span>
+              </button>
+              <button type="button" id="btnRetryWrongQuestions" onclick="practiceWrongQuestions()"
+                class="flex-1 sm:flex-initial justify-center px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs sm:text-sm font-bold shadow-xs transition-all flex items-center gap-1.5">
+                <span>🎯</span>
+                <span id="btnRetryWrongText">Luyện lại các câu vừa làm sai (0)</span>
+              </button>
+              <button type="button" onclick="backToExamSetup()"
+                class="w-full sm:w-auto justify-center px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold transition-all flex items-center gap-1.5">
+                <span>⚙️</span>
+                <span>Cấu hình đề</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4 ô thống kê chi tiết -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="p-3.5 rounded-xl bg-emerald-50/80 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800">
+              <div class="text-xs font-bold text-emerald-700 dark:text-emerald-400">Số câu đúng</div>
+              <div id="resCorrectCount" class="text-2xl font-extrabold text-emerald-700 dark:text-emerald-300 mt-1">0</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-rose-50/80 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800">
+              <div class="text-xs font-bold text-rose-700 dark:text-rose-400">Số câu làm sai</div>
+              <div id="resWrongCount" class="text-2xl font-extrabold text-rose-700 dark:text-rose-300 mt-1">0</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-amber-50/80 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800">
+              <div class="text-xs font-bold text-amber-700 dark:text-amber-400">Bỏ trống chưa làm</div>
+              <div id="resUnansweredCount" class="text-2xl font-extrabold text-amber-700 dark:text-amber-300 mt-1">0</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-100/80 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="text-xs font-bold text-slate-600 dark:text-slate-400">Tỷ lệ chính xác</div>
+              <div id="resAccuracyPercent" class="text-2xl font-extrabold text-slate-800 dark:text-white mt-1">0%</div>
+            </div>
+          </div>
+
+          <!-- Thống kê tỷ lệ đúng theo từng Chương -->
+          <div class="pt-5 border-t border-slate-100 dark:border-slate-800">
+            <h3 class="text-sm font-extrabold text-slate-800 dark:text-slate-200 mb-3 flex items-center gap-2">
+              <span>📊</span>
+              <span>Thống kê mức độ nắm vững kiến thức theo từng Chương</span>
+            </h3>
+            <div id="resChapterBreakdown" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+              <!-- Render thống kê từng chương bằng JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Thanh lọc khu vực Sửa bài & Chỉ ra lỗi sai -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-xs flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-extrabold text-base text-slate-900 dark:text-white flex items-center gap-2">
+            <span>🔍</span>
+            <span>Sửa bài chi tiết & Phân tích lỗi sai</span>
+          </h3>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="setReviewFilter('wrong_or_blank')" data-filter="wrong_or_blank"
+              class="review-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rose-600 text-white shadow-xs transition-all">
+              Câu sai & Bỏ trống
+            </button>
+            <button onclick="setReviewFilter('all')" data-filter="all"
+              class="review-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition-all">
+              Tất cả câu
+            </button>
+            <button onclick="setReviewFilter('correct')" data-filter="correct"
+              class="review-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition-all">
+              Câu đúng
+            </button>
+            <button onclick="setReviewFilter('flagged')" data-filter="flagged"
+              class="review-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition-all">
+              Câu cắm cờ
+            </button>
+          </div>
+        </div>
+
+        <!-- Danh sách sửa bài -->
+        <div id="examReviewList" class="space-y-4">
+          <!-- Render bằng JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- HỘP THOẠI XÁC NHẬN TÙY CHỈNH (KHÔNG DÙNG ALERT/CONFIRM)   -->
+  <!-- ========================================================= -->
+  <div id="customModalBackdrop" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-md w-full p-6 shadow-2xl animate-fade-in">
+      <div class="flex items-start gap-3.5">
+        <div class="w-11 h-11 rounded-xl bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl shrink-0">
+          ⚠️
+        </div>
+        <div class="space-y-1.5 flex-1">
+          <h3 id="modalTitle" class="font-bold text-lg text-slate-900 dark:text-white">Xác nhận</h3>
+          <p id="modalMessage" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+        </div>
+      </div>
+      <div class="flex items-center justify-end gap-2.5 mt-6">
+        <button onclick="closeCustomModal()"
+          class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-sm font-semibold transition-colors">
+          Hủy bỏ
+        </button>
+        <button id="modalConfirmBtn"
+          class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow-xs transition-colors">
+          Đồng ý
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- HỘP THOẠI LỊCH SỬ LÀM BÀI                                 -->
+  <!-- ========================================================= -->
+  <div id="historyModalBackdrop" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-2xl w-full p-6 shadow-2xl max-h-[85vh] flex flex-col animate-fade-in">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800">
+        <div>
+          <h3 class="font-bold text-lg text-slate-900 dark:text-white">📊 Lịch sử các lần thi mô phỏng</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Lưu tự động trên trình duyệt của bạn</p>
+        </div>
+        <button onclick="closeHistoryModal()" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 font-bold">
+          ✕
+        </button>
+      </div>
+      <div id="historyListContainer" class="flex-1 overflow-y-auto py-4 space-y-3">
+        <!-- Render bằng JS -->
+      </div>
+      <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <button onclick="clearExamHistory()" class="text-xs font-semibold text-rose-600 hover:text-rose-700 dark:text-rose-400">
+          🗑️ Xóa toàn bộ lịch sử
+        </button>
+        <button onclick="closeHistoryModal()" class="px-4 py-2 rounded-xl bg-slate-800 dark:bg-slate-700 text-white text-sm font-semibold">
+          Đóng
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast thông báo nổi -->
+  <div id="toastNotification" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 dark:bg-slate-800 text-white text-sm font-medium shadow-xl border border-slate-700">
+    <span id="toastIcon">🔀</span>
+    <span id="toastText">Thông báo</span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. NGÂN HÀNG DỮ LIỆU ĐẦY ĐỦ CHÍNH XÁC 100 CÂU HỎI (CÂU 1 ĐẾN CÂU 100)
+    // =========================================================================
+    const QUESTIONS_BANK = [
+      {
+        id: 1,
+        chapter: "Chương 2",
+        question: "Giá trị sử dụng của hàng hóa phụ thuộc vào:",
+        options: [
+          "Nhu cầu của con người",
+          "Sự phát triển của khoa học, công nghệ",
+          "Sự phát triển của nền sản xuất xã hội",
+          "Đáp án B, C đúng"
+        ],
+        answer: 3,
+        explanation: "Giá trị sử dụng do thuộc tính tự nhiên của vật thể quy định, nhưng việc phát hiện và khai thác các thuộc tính đó phụ thuộc vào sự phát triển của khoa học - công nghệ và nền sản xuất xã hội."
+      },
+      {
+        id: 2,
+        chapter: "Chương 2",
+        question: "Đưa ra cách hiểu đúng về \"Hàng hóa\":",
+        options: [
+          "Hàng hóa là sản phẩm có ích do con người tạo ra",
+          "Sản phẩm của lao động có thể thỏa mãn nhu cầu nào đó của con người và được trao đổi, mua bán",
+          "Đồ vật đáp ứng nhu cầu của ai đó",
+          "Sản phẩm để trao đổi hoặc cất trữ"
+        ],
+        answer: 1,
+        explanation: "Hàng hóa là sản phẩm của lao động, có thể thỏa mãn nhu cầu nào đó của con người thông qua trao đổi, mua bán."
+      },
+      {
+        id: 3,
+        chapter: "Chương 2",
+        question: "Giá trị của hàng hóa do:",
+        options: [
+          "Khan hiếm tài nguyên quyết định.",
+          "Quan hệ cung cầu quyết định",
+          "Hao phí lao động xã hội của người sản xuất kết tinh trong hàng hóa quyết định",
+          "Công dụng của hàng hóa quyết định. Hàng hóa càng có công dụng thì càng có giá trị cao."
+        ],
+        answer: 2,
+        explanation: "Giá trị của hàng hóa là lao động xã hội của người sản xuất hàng hóa kết tinh trong hàng hóa."
+      },
+      {
+        id: 4,
+        chapter: "Chương 2",
+        question: "Mệnh đề nào sai?",
+        options: [
+          "Mọi sản phẩm đều là hàng hóa",
+          "Mọi hàng hóa đều là sản phẩm",
+          "Mọi sản phẩm đều là kết quả của sản xuất",
+          "Không phải mọi sản phẩm đều là hàng hóa"
+        ],
+        answer: 0,
+        explanation: "Sản phẩm tự cung tự cấp không đem ra trao đổi, mua bán thì không phải là hàng hóa, nên mệnh đề \"Mọi sản phẩm đều là hàng hóa\" là sai."
+      },
+      {
+        id: 5,
+        chapter: "Chương 2",
+        question: "Giá trị hàng hóa là phạm trù:",
+        options: [
+          "Lịch sử",
+          "Vĩnh viễn",
+          "Xã hội",
+          "Triết học"
+        ],
+        answer: 0,
+        explanation: "Giá trị hàng hóa chỉ tồn tại trong nền kinh tế hàng hóa nên là phạm trù lịch sử (khác với giá trị sử dụng là phạm trù vĩnh viễn)."
+      },
+      {
+        id: 6,
+        chapter: "Chương 2",
+        question: "Hai hàng hóa trao đổi được với nhau vì:",
+        options: [
+          "Chúng cùng là sản phẩm của lao động",
+          "Có lượng thời gian hao phí lao động xã hội cần thiết để sản xuất ra chúng bằng nhau",
+          "Có lượng hao phí vật tư kỹ thuật bằng nhau",
+          "Cả A và B"
+        ],
+        answer: 3,
+        explanation: "Cơ sở chung để hai hàng hóa trao đổi được với nhau là chúng đều là sản phẩm của lao động và có lượng hao phí lao động xã hội cần thiết bằng nhau."
+      },
+      {
+        id: 7,
+        chapter: "Chương 2",
+        question: "Yếu tố ảnh hưởng đến giá cả hàng hóa:",
+        options: [
+          "Quan hệ cung cầu",
+          "Giá trị hàng hóa",
+          "Công dụng của hàng hóa",
+          "Cả A, B"
+        ],
+        answer: 3,
+        explanation: "Giá cả là biểu hiện bằng tiền của giá trị hàng hóa, chịu ảnh hưởng trực tiếp của giá trị hàng hóa, giá trị của tiền và quan hệ cung - cầu."
+      },
+      {
+        id: 8,
+        chapter: "Chương 2",
+        question: "Lượng giá trị của một đơn vị hàng hóa gồm:",
+        options: [
+          "Hao phí lao động quá khứ",
+          "Hao phí lao động mới",
+          "Chi phí sản xuất tư bản vào hàng hóa",
+          "Hao phí lao động quá khứ và hao phí lao động mới kết tinh vào hàng hóa"
+        ],
+        answer: 3,
+        explanation: "Lượng giá trị hàng hóa bao gồm lao động quá khứ (tư liệu sản xuất đã hao phí) và lao động sống (lao động mới kết tinh)."
+      },
+      {
+        id: 9,
+        chapter: "Chương 2",
+        question: "Các nhân tố ảnh hưởng đến lượng giá trị hàng hóa:",
+        options: [
+          "Năng suất lao động",
+          "Trình độ khoa học công nghệ được áp dụng vào sản xuất",
+          "Mức độ phức tạp của lao động",
+          "Đáp án A, B, C"
+        ],
+        answer: 3,
+        explanation: "Lượng giá trị hàng hóa chịu tác động bởi năng suất lao động (gắn liền với trình độ khoa học công nghệ) và tính chất giản đơn hay phức tạp của lao động."
+      },
+      {
+        id: 10,
+        chapter: "Chương 2",
+        question: "Trong sản xuất hàng hóa:",
+        options: [
+          "Lao động trí óc là lao động trừu tượng, lao động chân tay là lao động cụ thể",
+          "Lao động trí óc là lao động cụ thể, lao động chân tay là lao động trừu tượng",
+          "Lao động trí óc và lao động chân tay đều có 2 mặt là lao động cụ thể và lao động trừu tượng",
+          "Lao động trí óc và lao động chân tay là lao động cụ thể hoặc lao động trừu tượng"
+        ],
+        answer: 2,
+        explanation: "Mọi lao động sản xuất hàng hóa, dù là lao động trí óc hay lao động chân tay, đều có tính hai mặt: lao động cụ thể và lao động trừu tượng."
+      },
+      {
+        id: 11,
+        chapter: "Chương 2",
+        question: "Điền vào mệnh đề: \"Năng suất lao động tăng sẽ dẫn đến...\"",
+        options: [
+          "Số lượng hàng hóa sản xuất ra trong 1 đơn vị thời gian tăng, giá trị của một đơn vị hàng hóa giảm",
+          "Số lượng hàng hóa sản xuất ra trong 1 đơn vị thời gian tăng, giá trị của một đơn vị hàng hóa tăng",
+          "Giá trị của 1 đơn vị hàng hóa tăng",
+          "Giá cả hàng hóa tăng"
+        ],
+        answer: 0,
+        explanation: "Năng suất lao động tăng làm số lượng sản phẩm trong một đơn vị thời gian tăng lên, tổng giá trị không đổi nên giá trị của một đơn vị hàng hóa giảm xuống."
+      },
+      {
+        id: 12,
+        chapter: "Chương 2",
+        question: "Cường độ lao động tăng lên sẽ dẫn đến:",
+        options: [
+          "Giá trị của 1 đơn vị hàng hóa tăng lên",
+          "Tăng tổng giá trị tạo ra trong một đơn vị thời gian nhưng giá trị 1 đơn vị hàng hóa không đổi.",
+          "Không ảnh hưởng gì đến hoạt động sản xuất",
+          "Giá trị của 1 đơn vị hàng hóa giảm đi"
+        ],
+        answer: 1,
+        explanation: "Tăng cường độ lao động làm tăng hao phí lao động trong một đơn vị thời gian tương ứng với số sản phẩm tăng thêm, nên tổng giá trị tăng còn giá trị 1 đơn vị hàng hóa không đổi."
+      },
+      {
+        id: 13,
+        chapter: "Chương 2",
+        question: "Điểm giống nhau của tăng \"Năng suất lao động\" với tăng \"Cường độ lao động\" là:",
+        options: [
+          "Số lượng hàng hóa giảm",
+          "Số sản phẩm tăng lên",
+          "Hao phí nhiều sức cho quá trình sản xuất",
+          "Không có điểm giống nhau"
+        ],
+        answer: 1,
+        explanation: "Cả tăng năng suất lao động và tăng cường độ lao động đều làm cho số lượng sản phẩm sản xuất ra trong một đơn vị thời gian tăng lên."
+      },
+      {
+        id: 14,
+        chapter: "Chương 2",
+        question: "Khi đồng thời tăng năng suất lao động và cường độ lao động lên 2 lần thì ý nào dưới đây là đúng?",
+        options: [
+          "Tổng số hàng hóa tăng 4 lần",
+          "Tổng số giá trị hàng hóa tăng 4 lần",
+          "Giá trị 1 đơn vị hàng hóa giảm 4 lần",
+          "Giá trị 1 đơn vị hàng hóa không đổi"
+        ],
+        answer: 0,
+        explanation: "Năng suất tăng 2 lần làm sản phẩm tăng 2 lần; cường độ tăng 2 lần làm sản phẩm tăng tiếp 2 lần => Tổng số hàng hóa tăng 2 x 2 = 4 lần (tổng giá trị tăng 2 lần, giá trị 1 đơn vị giảm 2 lần)."
+      },
+      {
+        id: 15,
+        chapter: "Chương 2",
+        question: "Lao động của người sản xuất hàng hóa có tính 2 mặt:",
+        options: [
+          "Gồm: Lao động sống, lao động quá khứ",
+          "Gồm: Lao động giản đơn và lao động phức tạp",
+          "Gồm: Lao động tư nhân và lao động xã hội",
+          "Gồm: Lao động cụ thể, lao động trừu tượng"
+        ],
+        answer: 3,
+        explanation: "Lao động của người sản xuất hàng hóa có tính hai mặt là lao động cụ thể và lao động trừu tượng."
+      },
+      {
+        id: 16,
+        chapter: "Chương 2",
+        question: "Vì sao hàng hóa có 2 thuộc tính giá trị sử dụng và giá trị?",
+        options: [
+          "Sản xuất hàng hóa tồn tại mâu thuẫn giữa tính tư nhân và tính xã hội",
+          "Lao động sản xuất hàng hóa có tính 2 mặt: Lao động cụ thể và lao động trừu tượng",
+          "Để thể hiện các yếu tố khác nhau trong sản phẩm hàng hóa",
+          "Do lao động sản xuất hàng hóa chia làm 2 loại: lao động phức tạp và lao động giản đơn"
+        ],
+        answer: 1,
+        explanation: "Chính tính hai mặt của lao động sản xuất hàng hóa (lao động cụ thể và lao động trừu tượng) tạo nên hai thuộc tính của hàng hóa."
+      },
+      {
+        id: 17,
+        chapter: "Chương 2",
+        question: "Hãy chọn 1 nội dung đúng nhất nói về lao động cụ thể và lao động trừu tượng:",
+        options: [
+          "Lao động cụ thể tạo ra sản phẩm còn lao động trừu tượng không tạo ra sản phẩm",
+          "Lao động cụ thể tạo ra giá trị sử dụng của hàng hóa, lao động trừu tượng tạo ra giá trị hàng hóa",
+          "Lao động cụ thể tạo ra giá trị của hàng hóa, lao động trừu tượng tạo ra giá trị sử dụng hàng hóa",
+          "Lao động cụ thể tạo ra ít sản phẩm, lao động trừu tượng tạo ra nhiều sản phẩm"
+        ],
+        answer: 1,
+        explanation: "Lao động cụ thể tạo ra giá trị sử dụng của hàng hóa, còn lao động trừu tượng tạo ra giá trị hàng hóa."
+      },
+      {
+        id: 18,
+        chapter: "Chương 2",
+        question: "Bản chất \"tiền tệ\" là gì?",
+        options: [
+          "Là hàng hóa đặc biệt, làm vật ngang giá cho các hàng hóa khác.",
+          "Phản ánh hao phí lao động xã hội.",
+          "Phản ánh quan hệ xã hội giữa những người sản xuất và trao đổi hàng hóa.",
+          "Cả 3 đáp án A, B, C đúng"
+        ],
+        answer: 3,
+        explanation: "Tiền tệ là hàng hóa đặc biệt làm vật ngang giá chung thống nhất, kết tinh lao động xã hội và phản ánh quan hệ kinh tế - xã hội giữa những người sản xuất hàng hóa."
+      },
+      {
+        id: 19,
+        chapter: "Chương 2",
+        question: "Vì sao tiền thực hiện được chức năng thước đo giá trị?",
+        options: [
+          "Bởi vì bản thân tiền cũng là hàng hóa có giá trị",
+          "Bởi vì do nhà nước quy định",
+          "Bởi vì tiền được đưa vào trong lưu thông",
+          "Bởi vì tiền có khả năng cất trữ và ít bị hao mòn hữu hình của tự nhiên"
+        ],
+        answer: 0,
+        explanation: "Để đo lường giá trị của các hàng hóa khác, bản thân tiền tệ cũng phải là một hàng hóa có giá trị."
+      },
+      {
+        id: 20,
+        chapter: "Chương 2",
+        question: "Chọn ý đúng về \"thị trường\":",
+        options: [
+          "Là nơi diễn ra hành vi trao đổi mua bán hàng hóa giữa các chủ thể kinh tế.",
+          "Là tổng hòa các mối quan hệ về trao đổi, mua bán hàng hóa trong xã hội; bị ảnh hưởng bởi các điều kiện lịch sử, kinh tế xã hội nhất định.",
+          "Trong thị trường, các quan hệ và yếu tố sản xuất vận động theo quy luật thị trường.",
+          "Cả A, B, C đúng"
+        ],
+        answer: 3,
+        explanation: "Cả ba ý đều phản ánh đúng khái niệm thị trường theo cả nghĩa hẹp và nghĩa rộng."
+      },
+      {
+        id: 21,
+        chapter: "Chương 2",
+        question: "Thị trường có vai trò như thế nào?",
+        options: [
+          "Là điều kiện, môi trường cho sản xuất phát triển",
+          "Kích thích sáng tạo của mọi thành viên trong xã hội, phân bổ nguồn lực hiệu quả trong nền kinh tế.",
+          "Gắn kết nền kinh tế thành một chỉnh thể, gắn kết kinh tế quốc gia với kinh tế thế giới",
+          "Cả A, B, C đúng"
+        ],
+        answer: 3,
+        explanation: "Thị trường thực hiện cả 3 vai trò quan trọng trên đối với sản xuất và nền kinh tế."
+      },
+      {
+        id: 22,
+        chapter: "Chương 2",
+        question: "Nền kinh tế thị trường là gì?",
+        options: [
+          "Là nền kinh tế trong đó có sản xuất và trao đổi hàng hóa",
+          "Là nền kinh tế trong đó giá cả do nhà nước niêm yết công khai, minh bạch",
+          "Là nền kinh tế hàng hóa phát triển ở trình độ cao, vận hành theo cơ chế thị trường",
+          "Là nền kinh tế chịu sự tác động điều tiết của một số quy luật thị trường"
+        ],
+        answer: 2,
+        explanation: "Kinh tế thị trường là nền kinh tế hàng hóa phát triển ở trình độ cao, vận hành theo cơ chế thị trường."
+      },
+      {
+        id: 23,
+        chapter: "Chương 2",
+        question: "Nền kinh tế thị trường có các đặc trưng:",
+        options: [
+          "Là nền kinh tế mở",
+          "Gồm nhiều hình thức sở hữu tư liệu sản xuất",
+          "Giá cả hình thành theo nguyên tắc thị trường",
+          "Cả A, B, C"
+        ],
+        answer: 3,
+        explanation: "Nền kinh tế thị trường có đa dạng hình thức sở hữu, giá cả hình thành theo nguyên tắc thị trường và là nền kinh tế mở."
+      },
+      {
+        id: 24,
+        chapter: "Chương 3",
+        question: "Công thức T - H - T' ý nghĩa như thế nào?",
+        options: [
+          "Công thức chung của tư bản",
+          "Công thức lưu thông hàng hóa giản đơn",
+          "Công thức tiền sinh ra tiền",
+          "Công thức lợi nhuận trong nền sản xuất tư bản chủ nghĩa"
+        ],
+        answer: 0,
+        explanation: "T - H - T' (với T' = T + ΔT) là công thức chung của tư bản."
+      },
+      {
+        id: 25,
+        chapter: "Chương 3",
+        question: "Trong công thức T - H - T' trong đó T' = T + ΔT. Ý nghĩa của ΔT đó là:",
+        options: [
+          "Sản phẩm thặng dư",
+          "Giá trị thặng dư bị nhà tư bản chiếm đoạt",
+          "Thời gian làm việc thặng dư",
+          "Lợi nhuận của nhà tư bản"
+        ],
+        answer: 1,
+        explanation: "Số tiền trội ra ΔT so với số tiền ứng ra ban đầu được gọi là giá trị thặng dư (m)."
+      },
+      {
+        id: 26,
+        chapter: "Chương 3",
+        question: "Nguồn gốc của giá trị thặng dư là do:",
+        options: [
+          "Tiền sinh ra giá trị thặng dư.",
+          "Hàng hóa sức lao động sinh ra giá trị thặng dư",
+          "Vốn đầu tư của chủ tư bản tạo ra giá trị thặng dư",
+          "Máy móc tạo ra giá trị thặng dư"
+        ],
+        answer: 1,
+        explanation: "Hàng hóa sức lao động là hàng hóa đặc biệt có khả năng tạo ra giá trị thặng dư khi được đưa vào sử dụng."
+      },
+      {
+        id: 27,
+        chapter: "Chương 3",
+        question: "\"Tư bản\" là:",
+        options: [
+          "Là giá trị đem lại giá trị thặng dư",
+          "Là tiền nhà tư bản mua máy móc, nguyên liệu, nhà xưởng và thuê sức lao động để sản xuất giá trị thặng dư",
+          "Là phạm trù lịch sử",
+          "Cả 3 đáp án A, B, C đúng"
+        ],
+        answer: 3,
+        explanation: "Tư bản là giá trị mang lại giá trị thặng dư bằng cách bóc lột lao động làm thuê, biểu hiện quan hệ sản xuất mang tính lịch sử."
+      },
+      {
+        id: 28,
+        chapter: "Chương 3",
+        question: "Khi nhà tư bản trả công cho người công nhân đúng bằng giá trị hàng hóa sức lao động, thì có bóc lột giá trị thặng dư không?",
+        options: [
+          "Không bóc lột giá trị thặng dư",
+          "Vẫn bóc lột giá trị thặng dư",
+          "Còn tùy vào lĩnh vực là công nghiệp hay thương nghiệp",
+          "Còn tùy vào thời điểm trả công"
+        ],
+        answer: 1,
+        explanation: "Vẫn bóc lột giá trị thặng dư, vì khi tiêu dùng sức lao động, công nhân tạo ra lượng giá trị mới lớn hơn giá trị sức lao động được trả công."
+      },
+      {
+        id: 29,
+        chapter: "Chương 3",
+        question: "Hoàn thành mệnh đề sau: \"Hàng hóa sức lao động ...\"",
+        options: [
+          "Bao gồm cả thể lực và trí lực, là khả năng lao động của con người trong quá trình sản xuất",
+          "Bao gồm sức lao động của người công nhân và của chủ tư bản",
+          "Cũng có hai thuộc tính giá trị và giá trị sử dụng, nhưng hai thuộc tính này đặc biệt hơn so với hàng hóa thông thường",
+          "Là phạm trù vĩnh viễn, vì mọi phương thức sản xuất đều có những người lao động"
+        ],
+        answer: 2,
+        explanation: "Hàng hóa sức lao động cũng có hai thuộc tính là giá trị và giá trị sử dụng, nhưng cả hai thuộc tính này đều mang tính đặc biệt."
+      },
+      {
+        id: 30,
+        chapter: "Chương 3",
+        question: "Giá trị sử dụng của hàng hóa sức lao động đặc biệt, vì:",
+        options: [
+          "Số lượng lao động xã hội cần thiết để sản xuất và tái sản xuất ra sức lao động quyết định",
+          "Người công nhân có thể làm được công việc chủ tư bản thuê",
+          "Khi sử dụng hàng hóa sức lao động, có thể tạo ra lượng giá trị mới lớn hơn giá trị bản thân nó",
+          "Là phạm trù vĩnh viễn"
+        ],
+        answer: 2,
+        explanation: "Khi tiêu dùng hàng hóa sức lao động, nó tạo ra một lượng giá trị mới lớn hơn giá trị của bản thân nó (phần dôi ra là giá trị thặng dư)."
+      },
+      {
+        id: 31,
+        chapter: "Chương 3",
+        question: "Về mặt giá trị, hàng hóa sức lao động được cấu thành bởi:",
+        options: [
+          "Giá trị của tư liệu sinh hoạt cần thiết để tái sản xuất sức lao động người công nhân.",
+          "Chi phí đào tạo người lao động",
+          "Giá trị của tư liệu sinh hoạt cần thiết để nuôi con cái người công nhân",
+          "Cả A, B và C đúng"
+        ],
+        answer: 3,
+        explanation: "Giá trị hàng hóa sức lao động gồm giá trị tư liệu sinh hoạt nuôi bản thân người lao động, chi phí đào tạo và tư liệu sinh hoạt nuôi gia đình/con cái họ."
+      },
+      {
+        id: 32,
+        chapter: "Chương 3",
+        question: "\"Tiền công\" thực chất đó là:",
+        options: [
+          "Giá cả của hàng hóa sức lao động",
+          "Giá trị của lao động",
+          "Giá cả của lao động",
+          "Giá trị của sức lao động"
+        ],
+        answer: 0,
+        explanation: "Tiền công thực chất là giá cả của hàng hóa sức lao động, nhưng lại biểu hiện ra bên ngoài như là giá cả của lao động."
+      },
+      {
+        id: 33,
+        chapter: "Chương 3",
+        question: "Căn cứ nguồn gốc sinh ra giá trị thặng dư, tư bản được chia thành:",
+        options: [
+          "Tư bản bất biến và tư bản khả biến",
+          "Tư bản cố định và tư bản lưu động",
+          "Tư bản tiền tệ và tư bản sản xuất",
+          "Tư bản sản xuất và tư bản hàng hóa"
+        ],
+        answer: 0,
+        explanation: "Dựa vào vai trò đối với quá trình sản xuất giá trị thặng dư, tư bản chia thành tư bản bất biến (c) và tư bản khả biến (v)."
+      },
+      {
+        id: 34,
+        chapter: "Chương 3",
+        question: "Phân chia tư bản thành tư bản bất biến và tư bản khả biến, để:",
+        options: [
+          "Thấy được phương thức chu chuyển giá trị của tư bản sản xuất vào giá trị sản phẩm",
+          "Thấy được nguồn gốc sinh ra giá trị thặng dư là bộ phận tư bản khả biến",
+          "Thấy được nguồn gốc sinh ra giá trị thặng dư là bộ phận tư bản bất biến",
+          "Thấy được cách thức làm giàu của nhà tư bản"
+        ],
+        answer: 1,
+        explanation: "Sự phân chia này vạch rõ nguồn gốc duy nhất sinh ra giá trị thặng dư là bộ phận tư bản khả biến (v)."
+      },
+      {
+        id: 35,
+        chapter: "Chương 3",
+        question: "Yếu tố nào không thuộc tư bản bất biến:",
+        options: [
+          "Tư bản dùng để mua máy móc, thiết bị, nhà xưởng",
+          "Tư bản dùng để trả tiền lương, tiền thưởng cho công nhân",
+          "Tư bản dùng để đầu tư kết cấu hạ tầng phục vụ sản xuất",
+          "Tư bản dùng để mua nguyên liệu, vật liệu, phụ liệu"
+        ],
+        answer: 1,
+        explanation: "Tư bản dùng để trả tiền lương, tiền thưởng cho công nhân là tư bản khả biến (v), không thuộc tư bản bất biến (c)."
+      },
+      {
+        id: 36,
+        chapter: "Chương 3",
+        question: "Phương pháp sản xuất giá trị thặng dư tuyệt đối là:",
+        options: [
+          "Kéo dài thời gian của ngày lao động, còn thời gian lao động cần thiết không thay đổi",
+          "Tiết kiệm chi phí sản xuất",
+          "Sử dụng kỹ thuật tiên tiến, cải tiến tổ chức quản lý",
+          "Tăng năng suất lao động"
+        ],
+        answer: 0,
+        explanation: "Sản xuất giá trị thặng dư tuyệt đối thực hiện bằng cách kéo dài ngày lao động vượt quá thời gian lao động tất yếu, trong khi thời gian lao động tất yếu không đổi."
+      },
+      {
+        id: 37,
+        chapter: "Chương 3",
+        question: "Sản xuất giá trị thặng dư tương đối:",
+        options: [
+          "Thu được do kéo dài ngày lao động vượt quá thời gian lao động tất yếu, trong khi các yếu tố khác không đổi.",
+          "Thu được do rút ngắn thời gian lao động tất yếu",
+          "Thu được do tăng năng suất lao động ở các xí nghiệp cá biệt so với giá trị chung của xã hội",
+          "Thu được do kéo dài ngày lao động và tăng năng suất lao động"
+        ],
+        answer: 1,
+        explanation: "Giá trị thặng dư tương đối thu được nhờ rút ngắn thời gian lao động tất yếu (bằng cách tăng năng suất lao động xã hội), từ đó kéo dài tương ứng thời gian lao động thặng dư."
+      },
+      {
+        id: 38,
+        chapter: "Chương 3",
+        question: "Tư bản bất biến, ký hiệu:",
+        options: [
+          "K",
+          "c",
+          "v",
+          "m"
+        ],
+        answer: 1,
+        explanation: "Tư bản bất biến ký hiệu là c; tư bản khả biến là v; giá trị thặng dư là m; chi phí sản xuất là k."
+      },
+      {
+        id: 39,
+        chapter: "Chương 3",
+        question: "Chọn đáp án đúng về \"Tư bản khả biến\":",
+        options: [
+          "Tư bản khả biến là bộ phận trực tiếp tạo ra giá trị thặng dư",
+          "Bộ phận tư bản tồn tại dưới hình thái sức lao động",
+          "Tiền công người công nhân nhận được khi chủ tư bản trả",
+          "Cả A, B, C"
+        ],
+        answer: 3,
+        explanation: "Tư bản khả biến tồn tại dưới hình thái sức lao động (biểu hiện qua tiền công) và là bộ phận trực tiếp tạo ra giá trị thặng dư."
+      },
+      {
+        id: 40,
+        chapter: "Chương 3",
+        question: "Công thức tính \"lợi nhuận\":",
+        options: [
+          "p = m",
+          "p = G - k",
+          "p = c + v + m",
+          "p = k + m"
+        ],
+        answer: 1,
+        explanation: "Lợi nhuận (p) bằng giá trị/giá bán hàng hóa (G) trừ đi chi phí sản xuất tư bản chủ nghĩa (k): p = G - k."
+      },
+      {
+        id: 41,
+        chapter: "Chương 3",
+        question: "Lợi nhuận là:",
+        options: [
+          "Là phạm trù lịch sử",
+          "Là số chênh lệch giữa giá bán hàng hóa và chi phí sản xuất",
+          "Là biểu hiện bên ngoài của giá trị thặng dư",
+          "Cả A, B, C"
+        ],
+        answer: 3,
+        explanation: "Lợi nhuận là hình thái biểu hiện bên ngoài của giá trị thặng dư, tính bằng hiệu số giữa giá bán hàng hóa và chi phí sản xuất, mang tính lịch sử."
+      },
+      {
+        id: 42,
+        chapter: "Chương 3",
+        question: "Chọn đáp án đúng về \"Tỷ suất giá trị thặng dư\":",
+        options: [
+          "Công thức là: m' = (m/v).100%",
+          "Công thức là: m' = (t'/t).100%",
+          "Phản ánh trình độ bóc lột giá trị thặng dư của nhà tư bản",
+          "Cả A, B, C"
+        ],
+        answer: 3,
+        explanation: "Tỷ suất giá trị thặng dư được tính bằng (m/v).100% hoặc (t'/t).100%, phản ánh trình độ bóc lột của nhà tư bản."
+      },
+      {
+        id: 43,
+        chapter: "Chương 3",
+        question: "Nguồn gốc của lợi nhuận thương nghiệp:",
+        options: [
+          "Do lưu thông mà có",
+          "Do bán hàng hóa cao hơn giá trị",
+          "Do tiết kiệm chi phí vận chuyển",
+          "Là một phần giá trị thặng dư được tạo ra trong sản xuất"
+        ],
+        answer: 3,
+        explanation: "Lợi nhuận thương nghiệp là một phần giá trị thặng dư được tạo ra trong lĩnh vực sản xuất mà nhà tư bản công nghiệp nhường cho nhà tư bản thương nghiệp."
+      },
+      {
+        id: 44,
+        chapter: "Chương 3",
+        question: "Đặc điểm của Tư bản cho vay:",
+        options: [
+          "Quyền sử dụng tách khỏi quyền sở hữu",
+          "Tư bản cho vay là hàng hóa đặc biệt",
+          "Đáp án A và B đều đúng",
+          "Chính là hình thức \"Tiền đẻ ra tiền\""
+        ],
+        answer: 2,
+        explanation: "Tư bản cho vay có đặc điểm là quyền sử dụng tách rời quyền sở hữu và là một hàng hóa đặc biệt."
+      },
+      {
+        id: 45,
+        chapter: "Chương 3",
+        question: "Để thấy được nguồn gốc tạo ra GTTD, tư bản được chia thành:",
+        options: [
+          "Tư bản bất biến và tư bản khả biến",
+          "Tư bản cố định và tư bản lưu động",
+          "Tư bản sản xuất và tư bản lưu thông",
+          "Tư bản hàng hóa và tư bản tiền tệ"
+        ],
+        answer: 0,
+        explanation: "Phân chia thành tư bản bất biến (c) và tư bản khả biến (v) giúp chỉ rõ nguồn gốc tạo ra giá trị thặng dư là v."
+      },
+      {
+        id: 46,
+        chapter: "Chương 3",
+        question: "Tích lũy tư bản:",
+        options: [
+          "Là tiết kiệm chi tiêu của nhà tư bản và đem vào sản xuất",
+          "Là việc hợp nhất vốn của các nhà tư bản để mở rộng sản xuất",
+          "Là sự chuyển hóa một phần giá trị thặng dư thành tư bản",
+          "Là việc mở rộng quy mô sản xuất bằng việc vay vốn ngân hàng"
+        ],
+        answer: 2,
+        explanation: "Thực chất của tích lũy tư bản là sự chuyển hóa một phần giá trị thặng dư trở lại thành tư bản (tư bản hóa giá trị thặng dư)."
+      },
+      {
+        id: 47,
+        chapter: "Chương 4",
+        question: "Độc quyền định nghĩa là gì?",
+        options: [
+          "Là liên minh các chủ tư bản, trong việc sản xuất hàng hóa, dịch vụ.",
+          "Là sự liên minh giữa chủ tư bản, trong việc định giá hàng hóa, dịch vụ.",
+          "Là liên minh các chủ tư bản trong việc định giá cả độc quyền, nhằm thu lợi nhuận độc quyền cao.",
+          "Là sự liên minh giữa chủ tư bản, trong việc định giá cân bằng giá cả - thị trường hàng hóa, dịch vụ"
+        ],
+        answer: 2,
+        explanation: "Độc quyền là sự liên minh giữa các doanh nghiệp lớn, thâu tóm sản xuất và tiêu thụ hàng hóa, định ra giá cả độc quyền nhằm thu lợi nhuận độc quyền cao."
+      },
+      {
+        id: 48,
+        chapter: "Chương 4",
+        question: "Giá cả độc quyền là gì?",
+        options: [
+          "Là giá cả do các tổ chức độc quyền áp đặt trong mua, bán hàng hóa để đạt được lợi nhuận độc quyền cao",
+          "Là giá cả do các tổ chức độc quyền áp đặt trong mua hàng hóa để đạt được lợi nhuận độc quyền cao",
+          "Là giá cả do các tổ chức độc quyền áp đặt trong bán hàng hóa để đạt được lợi nhuận độc quyền cao",
+          "Là giá cả do các tổ chức độc quyền áp đặt trong mua, bán hàng hóa nhưng vẫn chịu sự điều tiết của Nhà nước"
+        ],
+        answer: 0,
+        explanation: "Giá cả độc quyền là giá cả do các tổ chức độc quyền áp đặt trong cả mua (giá thấp) và bán (giá cao) hàng hóa để thu lợi nhuận độc quyền cao."
+      },
+      {
+        id: 49,
+        chapter: "Chương 4",
+        question: "Khi mới bắt đầu quá trình độc quyền, các tổ chức độc quyền hình thành theo liên kết nào?",
+        options: [
+          "Ngang",
+          "Dọc",
+          "Cả A và B",
+          "Không có đáp án nào đúng"
+        ],
+        answer: 0,
+        explanation: "Khi mới bắt đầu quá trình độc quyền hóa, các tổ chức độc quyền hình thành theo liên kết ngang (liên kết các doanh nghiệp trong cùng ngành)."
+      },
+      {
+        id: 50,
+        chapter: "Chương 4",
+        question: "Hình thức tổ chức độc quyền đầu tiên là gì?",
+        options: [
+          "Xanhđica",
+          "Cácten",
+          "Tờ rớt",
+          "Công xooc xi om"
+        ],
+        answer: 1,
+        explanation: "Trình tự phát triển của các hình thức tổ chức độc quyền từ thấp đến cao là: Cácten -> Xanhđica -> Tờ rớt -> Công xooc xi om -> Công gơ lô mê rát."
+      },
+      {
+        id: 51,
+        chapter: "Chương 4",
+        question: "Trong giai đoạn độc quyền, các tổ chức độc quyền mua và bán hàng hóa theo giá cả độc quyền để thu được gì?",
+        options: [
+          "Lợi nhuận độc quyền cao.",
+          "Lợi nhuận",
+          "Lợi nhuận bình quân",
+          "Lợi nhuận cá biệt"
+        ],
+        answer: 0,
+        explanation: "Các tổ chức độc quyền áp đặt giá cả độc quyền nhằm thu được lợi nhuận độc quyền cao."
+      },
+      {
+        id: 52,
+        chapter: "Chương 4",
+        question: "Xuất khẩu tư bản là gì?",
+        options: [
+          "Xuất khẩu tư bản là xuất khẩu hàng hóa ra nước ngoài để thu lợi nhuận",
+          "Xuất khẩu tư bản là xuất khẩu giá trị ra nước ngoài nhằm chiếm đoạt giá trị thặng dư và các nguồn lợi nhuận khác ở các nước nhập khẩu tư bản.",
+          "Xuất khẩu tư bản là xuất khẩu giá trị ra nước ngoài nhằm giúp đỡ các nước kém phát triển",
+          "Xuất khẩu tư bản là xuất khẩu giá trị ra nước ngoài nhằm phân phối giá trị thặng dư ở các nước nhập khẩu tư bản"
+        ],
+        answer: 1,
+        explanation: "Xuất khẩu tư bản là xuất khẩu giá trị ra nước ngoài (đầu tư trực tiếp hoặc gián tiếp) nhằm chiếm đoạt giá trị thặng dư và các nguồn lợi nhuận khác ở các nước nhập khẩu tư bản."
+      },
+      {
+        id: 53,
+        chapter: "Chương 4",
+        question: "Các tổ chức độc quyền xuất hiện vào giai đoạn nào?",
+        options: [
+          "Từ giữa thế kỷ XV đến giữa thế kỷ XVII",
+          "Từ giữa thế kỷ XVI đến giữa thế kỷ XVII",
+          "Từ nửa cuối thế kỷ XVII đến nửa đầu thế kỷ XVIII",
+          "Cuối thế kỷ XIX đầu thế kỷ XX"
+        ],
+        answer: 3,
+        explanation: "Chủ nghĩa tư bản chuyển từ cạnh tranh tự do sang giai đoạn độc quyền vào cuối thế kỷ XIX đầu thế kỷ XX."
+      },
+      {
+        id: 54,
+        chapter: "Chương 4",
+        question: "Hãy chỉ ra tác động tiêu cực của độc quyền?",
+        options: [
+          "Thúc đẩy tiến bộ kỹ thuật",
+          "Góp phần thúc đẩy nền kinh tế phát triển theo hướng sản xuất lớn hiện đại",
+          "Tăng năng suất lao động",
+          "Phá vỡ cạnh tranh hoàn hảo gây thiệt hại cho người tiêu dùng và xã hội."
+        ],
+        answer: 3,
+        explanation: "Độc quyền phá vỡ cạnh tranh hoàn hảo, áp đặt giá cao gây thiệt hại cho người tiêu dùng và xã hội là tác động tiêu cực (A, B, C là tác động tích cực)."
+      },
+      {
+        id: 55,
+        chapter: "Chương 4",
+        question: "Hãy chỉ ra tác động tích cực của độc quyền?",
+        options: [
+          "Độc quyền tạo ra khả năng to lớn trong việc nghiên cứu và triển khai các hoạt động khoa học kỹ thuật, thúc đẩy tiến bộ kỹ thuật",
+          "Độc quyền xuất hiện phá vỡ cạnh tranh hoàn hảo gây thiệt hại cho người tiêu dùng và xã hội",
+          "Độc quyền có thể kìm hãm tiến bộ kỹ thuật, theo đó kìm hãm sự phát triển kinh tế, xã hội.",
+          "Độc quyền chi phối các quan hệ kinh tế, xã hội, làm tăng sự phân hóa giàu nghèo"
+        ],
+        answer: 0,
+        explanation: "Nhờ tiềm lực tài chính lớn, độc quyền có khả năng nghiên cứu và triển khai khoa học kỹ thuật, thúc đẩy tiến bộ kỹ thuật (B, C, D là tác động tiêu cực)."
+      },
+      {
+        id: 56,
+        chapter: "Chương 4",
+        question: "Đâu không phải là nguyên nhân hình thành các tổ chức độc quyền?",
+        options: [
+          "Do sự phát triển của lực lượng sản xuất",
+          "Do khủng hoảng và sự phát triển của các tổ chức tín dụng",
+          "Do cạnh tranh tự do",
+          "Do nhà nước xã hội chủ nghĩa"
+        ],
+        answer: 3,
+        explanation: "Độc quyền tư bản chủ nghĩa hình thành từ phát triển lực lượng sản xuất, cạnh tranh tự do gay gắt, khủng hoảng và sự phát triển của hệ thống tín dụng; không phải do nhà nước XHCN."
+      },
+      {
+        id: 57,
+        chapter: "Chương 4",
+        question: "Các công cụ chủ yếu để nhà nước tư sản điều tiết kinh tế là gì?",
+        options: [
+          "Ngân sách, thuế, hệ thống tiền tệ, tín dụng",
+          "Các doanh nghiệp nhà nước",
+          "Kế hoạch hóa hay chương trình hóa kinh tế và các công cụ hành chính, pháp lý.",
+          "Cả ba đáp án A, B, C đều đúng"
+        ],
+        answer: 3,
+        explanation: "Nhà nước tư sản sử dụng tổng hợp các công cụ tài chính - tiền tệ, doanh nghiệp nhà nước, kế hoạch hóa và pháp luật để điều tiết nền kinh tế."
+      },
+      {
+        id: 58,
+        chapter: "Chương 5",
+        question: "Bản chất Kinh tế thị trường định hướng XHCN?",
+        options: [
+          "Là nền kinh tế vận hành theo các quy luật của thị trường",
+          "Có mục tiêu là xây dựng XH dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+          "Có sự lãnh đạo bởi Đảng Cộng sản Việt Nam và được điều tiết bởi Nhà nước.",
+          "Cả 3 đáp án A, B, C"
+        ],
+        answer: 3,
+        explanation: "Kinh tế thị trường định hướng XHCN ở Việt Nam vừa vận hành theo quy luật thị trường, vừa hướng tới mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh dưới sự lãnh đạo của Đảng và quản lý của Nhà nước."
+      },
+      {
+        id: 59,
+        chapter: "Chương 5",
+        question: "KTTT định hướng XHCN ở Việt Nam được xác định bao gồm các hình thức sở hữu nào (theo quan điểm của Đại hội lần thứ XIII Đảng Cộng sản Việt Nam)?",
+        options: [
+          "Sở hữu nhà nước, sở hữu tập thể",
+          "Sở hữu tư nhân",
+          "Sở hữu hỗn hợp",
+          "Cả 3 đáp án A, B, C"
+        ],
+        answer: 3,
+        explanation: "KTTT định hướng XHCN ở Việt Nam tồn tại nhiều hình thức sở hữu: sở hữu nhà nước, sở hữu tập thể, sở hữu tư nhân và sở hữu hỗn hợp."
+      },
+      {
+        id: 60,
+        chapter: "Chương 5",
+        question: "Điền vào dấu \"...\": \"Trong nền kinh tế thị trường định hướng XHCN ở Việt Nam ... đóng vai trò định hướng, xây dựng và hoàn thiện thể chế kinh tế\"",
+        options: [
+          "Nhà nước",
+          "Người sản xuất",
+          "Người tiêu dùng",
+          "Chủ thể trung gian"
+        ],
+        answer: 0,
+        explanation: "Nhà nước đóng vai trò định hướng, xây dựng và hoàn thiện thể chế kinh tế thị trường định hướng XHCN."
+      },
+      {
+        id: 61,
+        chapter: "Chương 4",
+        question: "Xét về hình thức đầu tư, xuất khẩu tư bản bao gồm những gì?",
+        options: [
+          "Đầu tư trực tiếp",
+          "Đầu tư gián tiếp",
+          "Cả A và B",
+          "Đầu tư trực tiếp, đầu tư gián tiếp, đầu tư hỗn hợp"
+        ],
+        answer: 2,
+        explanation: "Xét về hình thức đầu tư, xuất khẩu tư bản bao gồm đầu tư trực tiếp (FDI) và đầu tư gián tiếp (FPI/ODA)."
+      },
+      {
+        id: 62,
+        chapter: "Chương 4",
+        question: "Độc quyền nhà nước hiểu thế nào là đúng?",
+        options: [
+          "Là kiểu tổ chức do tư nhân thực hiện",
+          "Là kiểu tổ chức có cả tư nhân và nhà nước kết hợp với nhau",
+          "Tư nhân và Nhà nước cùng kết hợp, nhưng dựa trên sức mạnh của nhà nước.",
+          "Là kiểu tổ chức mà sức mạnh của tư nhân và nhà nước là cân bằng nhau."
+        ],
+        answer: 2,
+        explanation: "Độc quyền nhà nước là sự kết hợp sức mạnh của các tổ chức độc quyền tư nhân với sức mạnh của nhà nước tư sản, trong đó dựa trên sức mạnh của nhà nước để phục vụ lợi ích của độc quyền."
+      },
+      {
+        id: 63,
+        chapter: "Chương 5",
+        question: "Định hướng XHCN có mục tiêu đạt được những giá trị cốt lõi là gì?",
+        options: [
+          "Quân đội hùng mạnh",
+          "Đời sống nhân dân ấm no, hạnh phúc",
+          "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+          "Nền văn hóa tiên tiến đậm đà bản sắc dân tộc"
+        ],
+        answer: 2,
+        explanation: "Mục tiêu tổng quát và giá trị cốt lõi của định hướng XHCN là \"dân giàu, nước mạnh, dân chủ, công bằng, văn minh\"."
+      },
+      {
+        id: 64,
+        chapter: "Chương 5",
+        question: "Nhà nước pháp quyền XHCN Việt Nam đặt dưới sự lãnh đạo:",
+        options: [
+          "Đảng Cộng sản Việt Nam",
+          "Quốc hội Việt Nam",
+          "Quân đội nhân dân Việt Nam",
+          "Chính phủ Việt Nam"
+        ],
+        answer: 0,
+        explanation: "Nhà nước pháp quyền XHCN Việt Nam đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
+      },
+      {
+        id: 65,
+        chapter: "Chương 5",
+        question: "Trong nền KTTT định hướng XHCN ở Việt Nam, yếu tố đóng vai trò là động lực chủ yếu trong việc giải phóng sức sản xuất là?",
+        options: [
+          "Cung",
+          "Cầu",
+          "Thị trường",
+          "Cung và cầu"
+        ],
+        answer: 2,
+        explanation: "Thị trường đóng vai trò là động lực chủ yếu để giải phóng sức sản xuất, huy động và phân bổ hiệu quả các nguồn lực."
+      },
+      {
+        id: 66,
+        chapter: "Chương 5",
+        question: "Mục tiêu phát triển nền KTTT định hướng XHCN ở Việt Nam là gì?",
+        options: [
+          "Để tạo ra cơ sở vật chất - kỹ thuật của CNXH",
+          "Làm cho cuộc sống người dân tốt hơn",
+          "Đạt mục tiêu \"dân giàu, nước mạnh, dân chủ, công bằng, văn minh\"",
+          "Cả 3 đáp án A, B, C"
+        ],
+        answer: 3,
+        explanation: "Phát triển KTTT định hướng XHCN nhằm xây dựng cơ sở vật chất - kỹ thuật của CNXH, nâng cao đời sống nhân dân và đạt mục tiêu \"dân giàu, nước mạnh, dân chủ, công bằng, văn minh\"."
+      },
+      {
+        id: 67,
+        chapter: "Chương 5",
+        question: "Trong nền KTTT định hướng XHCN ở Việt Nam, thành phần kinh tế nào giữ vai trò chủ đạo?",
+        options: [
+          "Thành phần kinh tế nhà nước",
+          "Thành phần kinh tế tư nhân",
+          "Thành phần kinh tế tập thể",
+          "Thành phần kinh tế có vốn đầu tư nước ngoài"
+        ],
+        answer: 0,
+        explanation: "Kinh tế nhà nước giữ vai trò chủ đạo trong nền kinh tế thị trường định hướng XHCN ở Việt Nam."
+      },
+      {
+        id: 68,
+        chapter: "Chương 5",
+        question: "Trong nền KTTT định hướng XHCN ở Việt Nam, thành phần kinh tế nào giữ vai trò là một động lực quan trọng?",
+        options: [
+          "Thành phần kinh tế nhà nước",
+          "Thành phần kinh tế tư nhân",
+          "Thành phần kinh tế tập thể",
+          "Thành phần kinh tế có vốn đầu tư nước ngoài"
+        ],
+        answer: 1,
+        explanation: "Kinh tế tư nhân giữ vai trò là một động lực quan trọng của nền kinh tế."
+      },
+      {
+        id: 69,
+        chapter: "Chương 5",
+        question: "Lợi ích kinh tế được hiểu:",
+        options: [
+          "Đó là khi tham gia thực hiện các hoạt động kinh tế thì con người thu được lợi ích vật chất",
+          "Đó là khi tham gia thực hiện các hoạt động kinh tế thì con người thu được lợi ích vật chất và lợi ích tinh thần",
+          "Đó là lợi ích vật chất của doanh nghiệp",
+          "Đó là lợi ích vật chất của người lao động gồm: Lương, thưởng của người lao động"
+        ],
+        answer: 0,
+        explanation: "Lợi ích kinh tế là lợi ích vật chất, lợi ích thu được khi thực hiện các hoạt động kinh tế của con người."
+      },
+      {
+        id: 70,
+        chapter: "Chương 5",
+        question: "Lợi ích kinh tế của chủ doanh nghiệp được thể hiện ở:",
+        options: [
+          "Doanh thu",
+          "Lãi suất",
+          "Lợi nhuận",
+          "Tốc độ tăng trưởng"
+        ],
+        answer: 2,
+        explanation: "Lợi ích kinh tế của chủ doanh nghiệp thể hiện trực tiếp ở lợi nhuận thu được."
+      },
+      {
+        id: 71,
+        chapter: "Chương 5",
+        question: "Lợi ích kinh tế của người lao động được thể hiện trước hết ở:",
+        options: [
+          "Thu nhập",
+          "Bảo hiểm xã hội",
+          "Phúc lợi xã hội",
+          "Tiền công thực tế"
+        ],
+        answer: 0,
+        explanation: "Lợi ích kinh tế của người lao động được thể hiện trước hết ở thu nhập mà họ nhận được từ hoạt động lao động."
+      },
+      {
+        id: 72,
+        chapter: "Chương 5",
+        question: "Trong các hình thức lợi ích kinh tế, hình thức được coi là cơ sở, nền tảng của những lợi ích còn lại là:",
+        options: [
+          "Lợi ích kinh tế cá nhân",
+          "Lợi ích kinh tế xã hội",
+          "Lợi ích kinh tế tập thể",
+          "Lợi ích kinh tế nhóm"
+        ],
+        answer: 0,
+        explanation: "Lợi ích kinh tế cá nhân là cơ sở, nền tảng của các lợi ích còn lại vì cá nhân là tế bào của xã hội và là động lực trực tiếp thúc đẩy sản xuất."
+      },
+      {
+        id: 73,
+        chapter: "Chương 5",
+        question: "Đối với KTTT định hướng XHCN ở Việt Nam, Đảng lãnh đạo nền kinh tế thông qua đâu?",
+        options: [
+          "Cương lĩnh cũng như các đường lối để thực hiện phát triển kinh tế xã hội",
+          "Đảng đề ra chủ trương, cũng như các quyết sách ở từng giai đoạn phát triển đất nước",
+          "Cả A và B đúng",
+          "Chính sách, pháp luật về kinh tế"
+        ],
+        answer: 2,
+        explanation: "Đảng lãnh đạo nền kinh tế thông qua cương lĩnh, đường lối phát triển kinh tế - xã hội và các chủ trương, quyết sách lớn trong từng giai đoạn."
+      },
+      {
+        id: 74,
+        chapter: "Chương 5",
+        question: "Trong nền KTTT định hướng XHCN ở Việt Nam, để thực hiện vai trò của mình, Nhà nước phải thông qua đâu?",
+        options: [
+          "Các quy định của hệ thống pháp luật",
+          "Xây dựng các quy hoạch và kế hoạch",
+          "Sử dụng các công cụ kinh tế cũng như xây dựng các chính sách",
+          "Cả 3 đáp án A, B, C đúng"
+        ],
+        answer: 3,
+        explanation: "Nhà nước quản lý và điều tiết nền kinh tế thông qua pháp luật, chiến lược, quy hoạch, kế hoạch, chính sách và các công cụ kinh tế."
+      },
+      {
+        id: 75,
+        chapter: "Chương 5",
+        question: "Trong nền KTTT định hướng XHCN ở Việt Nam, nhà nước tác động vào thị trường thông qua yếu tố nào?",
+        options: [
+          "Bằng cơ chế",
+          "Đưa ra các chính sách.",
+          "Sử dụng các công cụ kinh tế",
+          "Cả 3 đáp án A, B, C"
+        ],
+        answer: 3,
+        explanation: "Nhà nước tác động vào thị trường thông qua cơ chế, chính sách và các công cụ kinh tế vĩ mô."
+      },
+      {
+        id: 76,
+        chapter: "Chương 5",
+        question: "Trong nền KTTT định hướng XHCN ở Việt Nam hình thức phân phối nào phản ánh định hướng XHCN:",
+        options: [
+          "Phân phối theo lao động",
+          "Phân phối theo hiệu quả kinh tế",
+          "Phân phối theo phúc lợi",
+          "Cả 3 đáp án A, B, C"
+        ],
+        answer: 3,
+        explanation: "Nền KTTT định hướng XHCN thực hiện phân phối theo lao động, theo hiệu quả kinh tế và phân phối thông qua hệ thống phúc lợi xã hội."
+      },
+      {
+        id: 77,
+        chapter: "Chương 5",
+        question: "Trong nền KTTT định hướng XHCN ở Việt Nam, Nhà nước không thực hiện chức năng nào?",
+        options: [
+          "Xây dựng và hoàn thiện thể chế",
+          "Kiểm soát độc quyền",
+          "Khắc phục tình trạng thị trường không hoàn hảo",
+          "Cung cấp tất cả các hàng hóa và dịch vụ cho thị trường"
+        ],
+        answer: 3,
+        explanation: "Nhà nước không cung cấp tất cả hàng hóa, dịch vụ cho thị trường mà chỉ cung ứng hàng hóa, dịch vụ công thiết yếu và điều tiết vĩ mô."
+      },
+      {
+        id: 78,
+        chapter: "Chương 5",
+        question: "Ở Việt Nam, thể chế KTTT định hướng XHCN phải là thể chế phục vụ và vì lợi ích của ai?",
+        options: [
+          "Giai cấp công nhân và nông dân",
+          "Đảng Cộng sản Việt Nam",
+          "Nhân dân",
+          "Nhà nước xã hội chủ nghĩa Việt Nam"
+        ],
+        answer: 2,
+        explanation: "Thể chế KTTT định hướng XHCN ở Việt Nam là thể chế phục vụ và vì lợi ích của nhân dân."
+      },
+      {
+        id: 79,
+        chapter: "Chương 5",
+        question: "Hãy cho biết mối quan hệ lợi ích kinh tế như thế nào?",
+        options: [
+          "Có sự thống nhất",
+          "Có sự mâu thuẫn",
+          "Thống nhất và mâu thuẫn",
+          "Không có mối liên hệ với nhau"
+        ],
+        answer: 2,
+        explanation: "Các quan hệ lợi ích kinh tế vừa có sự thống nhất, vừa có sự mâu thuẫn với nhau."
+      },
+      {
+        id: 80,
+        chapter: "Chương 6",
+        question: "Trong lịch sử phát triển, cho đến nay loài người đã trải qua mấy cuộc CMCN?",
+        options: [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        answer: 3,
+        explanation: "Loài người đã trải qua 4 cuộc cách mạng công nghiệp (1.0, 2.0, 3.0 và 4.0)."
+      },
+      {
+        id: 81,
+        chapter: "Chương 6",
+        question: "Công nghiệp hóa là gì?",
+        options: [
+          "CNH là quá trình chuyển đổi nền sản xuất xã hội từ dựa trên lao động thủ công là chính sang nền sản xuất xã hội dựa chủ yếu trên lao động bằng máy móc nhằm tạo ra năng suất LĐ XH cao",
+          "CNH là quá trình hiện đại hóa hoạt động sản xuất trong XH",
+          "CNH là quá trình chuyển nền sản xuất xã hội sang chủ yếu bằng máy móc nhằm tạo ra năng suất lao động xã hội cao",
+          "CNH là quá trình chuyển từ lao động thủ công sang lao động bằng máy móc"
+        ],
+        answer: 0,
+        explanation: "Công nghiệp hóa là quá trình chuyển đổi nền sản xuất xã hội từ dựa trên lao động thủ công là chính sang nền sản xuất xã hội dựa chủ yếu trên lao động bằng máy móc nhằm tạo ra năng suất lao động xã hội cao."
+      },
+      {
+        id: 82,
+        chapter: "Chương 6",
+        question: "CNH ở nước Anh bắt đầu từ ngành:",
+        options: [
+          "Công nghiệp nhẹ",
+          "Công nghiệp nặng",
+          "Dịch vụ",
+          "Cơ khí chế tạo máy"
+        ],
+        answer: 0,
+        explanation: "Mô hình CNH cổ điển ở nước Anh bắt đầu từ ngành công nghiệp nhẹ (trực tiếp là ngành công nghiệp dệt)."
+      },
+      {
+        id: 83,
+        chapter: "Chương 6",
+        question: "Mô hình CNH tiêu biểu trên thế giới là:",
+        options: [
+          "Mô hình CNH cổ điển",
+          "Mô hình CNH kiểu Liên Xô",
+          "Mô hình CNH của Nhật Bản & các nước công nghiệp mới (NICs)",
+          "Cả 3 đáp án A, B, C đúng"
+        ],
+        answer: 3,
+        explanation: "Trên thế giới có 3 mô hình CNH tiêu biểu: CNH cổ điển, CNH kiểu Liên Xô và CNH của Nhật Bản & các nước NICs."
+      },
+      {
+        id: 84,
+        chapter: "Chương 6",
+        question: "Nhật Bản và các nước công nghiệp mới (NICs) sử dụng con đường nào để tiến hành CNH, HĐH?",
+        options: [
+          "Đầu tư nghiên cứu, chế tạo và hoàn thiện dần dần trình độ công nghệ từ trình độ thấp đến trình độ cao",
+          "Tiếp nhận chuyển giao công nghệ hiện đại từ nước phát triển hơn",
+          "Xây dựng chiến lược phát triển KH - CN nhiều tầng, kết hợp công nghệ truyền thống và công nghệ hiện đại",
+          "Cả 3 đáp án A, B, C"
+        ],
+        answer: 3,
+        explanation: "Nhật Bản và các nước NICs kết hợp cả 3 con đường trên để rút ngắn quá trình CNH, HĐH."
+      },
+      {
+        id: 85,
+        chapter: "Chương 6",
+        question: "Trong hệ thống cơ cấu kinh tế, nội dung giữ vai trò quan trọng nhất là:",
+        options: [
+          "Cơ cấu ngành",
+          "Cơ cấu vùng",
+          "Cơ cấu thành phần",
+          "Không có đáp án nào đúng"
+        ],
+        answer: 0,
+        explanation: "Cơ cấu ngành kinh tế giữ vị trí quan trọng nhất vì phản ánh trình độ phân công lao động xã hội và trình độ phát triển của lực lượng sản xuất."
+      },
+      {
+        id: 86,
+        chapter: "Chương 6",
+        question: "Cơ cấu kinh tế là:",
+        options: [
+          "Mối quan hệ tỷ lệ giữa các ngành, các vùng và các thành phần kinh tế",
+          "Việc sắp xếp các lĩnh vực trong nền kinh tế",
+          "Quan hệ tỷ lệ giữa các ngành kinh tế",
+          "Việc tổ chức nền kinh tế thành các thành phần khác nhau"
+        ],
+        answer: 0,
+        explanation: "Cơ cấu kinh tế là mối quan hệ tỷ lệ giữa các ngành, các vùng và các thành phần kinh tế."
+      },
+      {
+        id: 87,
+        chapter: "Chương 6",
+        question: "Hội nhập kinh tế quốc tế là gì?",
+        options: [
+          "Là 1 quốc gia tham gia vào nền kinh tế thế giới để đạt được mục tiêu ổn định kinh tế vĩ mô.",
+          "Là quá trình quốc gia đó thực hiện gắn kết nền kinh tế của mình với nền kinh tế thế giới dựa trên sự chia sẻ lợi ích, đồng thời tuân thủ các chuẩn mực quốc tế chung.",
+          "Là quá trình quốc gia gắn kết với thế giới trên các phương diện: chính trị, kinh tế văn hóa.",
+          "Là gia nhập tổ chức kinh tế quốc tế WTO."
+        ],
+        answer: 1,
+        explanation: "Hội nhập kinh tế quốc tế của một quốc gia là quá trình quốc gia đó gắn kết nền kinh tế của mình với nền kinh tế thế giới dựa trên sự chia sẻ lợi ích đồng thời tuân thủ các chuẩn mực quốc tế chung."
+      },
+      {
+        id: 88,
+        chapter: "Chương 6",
+        question: "Tại sao nói: \"Hội nhập kinh tế quốc tế là tất yếu khách quan đối với Việt Nam\"?",
+        options: [
+          "Do xu thế khách quan trong bối cảnh toàn cầu hóa kinh tế.",
+          "Gia tăng thêm uy tín cho quốc gia.",
+          "Hội nhập kinh tế quốc tế là phương thức phát triển của các nước kể cả các nước đang và kém phát triển.",
+          "Đáp án A và C đúng"
+        ],
+        answer: 3,
+        explanation: "Hội nhập kinh tế quốc tế là tất yếu khách quan do xu thế toàn cầu hóa kinh tế và là phương thức phát triển phổ biến của các nước đang và kém phát triển."
+      },
+      {
+        id: 89,
+        chapter: "Chương 6",
+        question: "Toàn cầu hóa là gì?",
+        options: [
+          "Là một quốc gia tham gia hội nhập kinh tế quốc tế.",
+          "Là việc các quốc gia trong khu vực liên kết & phụ thuộc lẫn nhau.",
+          "Là quá trình tạo ra liên kết & sự phụ thuộc lẫn nhau ngày càng tăng giữa các quốc gia trên quy mô toàn cầu.",
+          "Chỉ diễn ra trên phương diện kinh tế."
+        ],
+        answer: 2,
+        explanation: "Toàn cầu hóa là quá trình tạo ra liên kết và sự phụ thuộc lẫn nhau ngày càng tăng giữa các quốc gia trên quy mô toàn cầu."
+      },
+      {
+        id: 90,
+        chapter: "Chương 6",
+        question: "Giá trị của hội nhập kinh tế quốc tế là:",
+        options: [
+          "Tạo ra cơ hội để các quốc gia giải quyết những vấn đề toàn cầu đã & đang xuất hiện ngày càng nhiều",
+          "Là cơ hội để tiếp cận & sử dụng được các nguồn lực bên ngoài: tài chính, KHCN, trình độ quản lý tiên tiến.",
+          "Mở cửa thị trường, thu hút vốn, thúc đẩy công nghiệp hóa, tăng tích lũy, tạo cơ hội việc làm mới, nâng cao thu nhập",
+          "Cả 3 đáp án A, B & C đúng"
+        ],
+        answer: 3,
+        explanation: "Cả 3 ý đều là những tác động tích cực và giá trị mà hội nhập kinh tế quốc tế mang lại."
+      },
+      {
+        id: 91,
+        chapter: "Chương 6",
+        question: "\"Đầu tư quốc tế là hình thức di chuyển quốc gia về ... từ quốc gia này đến quốc gia khác\":",
+        options: [
+          "Vốn",
+          "Kỹ thuật",
+          "Người lao động",
+          "Hàng hóa"
+        ],
+        answer: 0,
+        explanation: "Đầu tư quốc tế là sự di chuyển vốn từ quốc gia này sang quốc gia khác nhằm mục đích sinh lời."
+      },
+      {
+        id: 92,
+        chapter: "Chương 6",
+        question: "\"Đẩy mạnh CNH, HĐH đất nước\" được coi là ... để xây dựng thành công nền kinh tế độc lập, tự chủ đi đôi với tích cực & chủ động hội nhập kinh tế quốc tế?",
+        options: [
+          "Kết quả",
+          "Biện pháp",
+          "Nguyên nhân",
+          "Bài học"
+        ],
+        answer: 1,
+        explanation: "Đẩy mạnh CNH, HĐH đất nước là biện pháp trọng tâm để xây dựng nền kinh tế độc lập, tự chủ gắn với hội nhập kinh tế quốc tế."
+      },
+      {
+        id: 93,
+        chapter: "Chương 6",
+        question: "ODA có nghĩa là gì?",
+        options: [
+          "Khoản vốn hỗ trợ phát triển chính thức",
+          "Đầu tư trực tiếp nước ngoài",
+          "Đầu tư gián tiếp nước ngoài",
+          "Xuất khẩu tư bản"
+        ],
+        answer: 0,
+        explanation: "ODA (Official Development Assistance) là hỗ trợ phát triển chính thức."
+      },
+      {
+        id: 94,
+        chapter: "Chương 6",
+        question: "FDI có nghĩa là gì?",
+        options: [
+          "Đầu tư nước ngoài",
+          "Vốn đầu tư trực tiếp nước ngoài",
+          "Vốn đầu tư gián tiếp nước ngoài",
+          "Xuất khẩu tư bản"
+        ],
+        answer: 1,
+        explanation: "FDI (Foreign Direct Investment) là vốn đầu tư trực tiếp nước ngoài."
+      },
+      {
+        id: 95,
+        chapter: "Chương 6",
+        question: "Toàn cầu hóa diễn ra ở:",
+        options: [
+          "Mặt kinh tế",
+          "Mặt chính trị",
+          "Mặt văn hóa - xã hội",
+          "Cả 3 đáp án A, B, C"
+        ],
+        answer: 3,
+        explanation: "Toàn cầu hóa diễn ra trên nhiều phương diện: kinh tế, chính trị, văn hóa - xã hội..."
+      },
+      {
+        id: 96,
+        chapter: "Chương 6",
+        question: "Nội dung hội nhập kinh tế quốc tế gồm:",
+        options: [
+          "Chuẩn bị các điều kiện để thực hiện hội nhập hiệu quả, thành công.",
+          "Thực hiện đa dạng các hình thức và mức độ hội nhập kinh tế quốc tế.",
+          "Tham gia các nền văn hóa tiến bộ trên toàn cầu",
+          "Đáp án A và B đúng"
+        ],
+        answer: 3,
+        explanation: "Nội dung hội nhập kinh tế quốc tế gồm hai phần: chuẩn bị các điều kiện để thực hiện hội nhập hiệu quả và thực hiện đa dạng các hình thức, mức độ hội nhập."
+      },
+      {
+        id: 97,
+        chapter: "Chương 6",
+        question: "Ở phạm vi khoa học công nghệ, lợi ích của hội nhập quốc tế mang lại là:",
+        options: [
+          "Làm tăng khả năng thu hút KHCN hiện đại vào nền kinh tế",
+          "Tăng cơ hội cho các doanh nghiệp thu hút được nguồn tín dụng đầu tư quốc tế",
+          "Mở rộng cơ hội tìm kiếm việc",
+          "Tiếp cận với văn hóa tiến bộ của thế giới"
+        ],
+        answer: 0,
+        explanation: "Ở phạm vi khoa học công nghệ, hội nhập giúp tăng khả năng thu hút và tiếp thu khoa học - công nghệ hiện đại vào nền kinh tế."
+      },
+      {
+        id: 98,
+        chapter: "Chương 6",
+        question: "Trong các tác động của hội nhập quốc tế, đâu là tác động tiêu cực xét về mặt kinh tế?",
+        options: [
+          "Sự \"xâm lăng\" lối sống của nước ngoài vào giới trẻ hiện nay",
+          "Tạo ra một số thách thức đối với quyền lực nhà nước, những âm mưu diễn biến thù địch",
+          "Các doanh nghiệp trong nước đối mặt với sự cạnh tranh khốc liệt với doanh nghiệp nước ngoài",
+          "Bất bình đẳng xã hội gia tăng"
+        ],
+        answer: 2,
+        explanation: "Cạnh tranh gay gắt khiến nhiều doanh nghiệp trong nước gặp khó khăn, thậm chí phá sản là tác động tiêu cực trực tiếp về mặt kinh tế."
+      },
+      {
+        id: 99,
+        chapter: "Chương 6",
+        question: "Ở phạm vi lĩnh vực an ninh - quốc phòng, lợi ích của hội nhập mang lại:",
+        options: [
+          "Vấn đề an ninh ở khu vực cũng như trên thế giới được duy trì và đảm bảo.",
+          "Những vấn đề chung được phối hợp cùng nhau giải quyết.",
+          "Tiếp thu những giá trị văn hóa quốc tế",
+          "Cả A và B đúng"
+        ],
+        answer: 3,
+        explanation: "Hội nhập giúp duy trì, đảm bảo an ninh khu vực và thế giới, đồng thời phối hợp giải quyết các vấn đề an ninh chung."
+      },
+      {
+        id: 100,
+        chapter: "Chương 6",
+        question: "Ảnh hưởng của hội nhập kinh tế quốc tế đối với chất lượng nguồn nhân lực như thế nào?",
+        options: [
+          "Người lao động có tay nghề cao hơn",
+          "Các hoạt động giáo dục - đào tạo, nghiên cứu khoa học được đẩy mạnh hợp tác giữa các nước với nhau",
+          "Cơ hội học hỏi công nghệ mới",
+          "Đáp án A, B và C đúng"
+        ],
+        answer: 3,
+        explanation: "Hội nhập kinh tế quốc tế nâng cao chất lượng nguồn nhân lực thông qua hợp tác giáo dục - đào tạo, nghiên cứu khoa học, tiếp cận công nghệ mới và nâng cao tay nghề người lao động."
+      }
+    ];
+
+    const OPTION_LABELS = ["A", "B", "C", "D"];
+
+    // =========================================================================
+    // 2. THUẬT TOÁN XÁO TRỘN FISHER-YATES & ĐẢO ĐÁP ÁN AN TOÀN NGỮ NGHĨA
+    // =========================================================================
+    function fisherYatesShuffle(array) {
+      const arr = [...array];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    /**
+     * Đảo đáp án thông minh:
+     * Tự động nhận diện các phương án tham chiếu chữ cái A, B, C, D
+     * (ví dụ: "Cả A, B, C", "Đáp án A và C đúng", "Cả A và B", "Không có đáp án nào đúng")
+     * và giữ nguyên thứ tự gốc để không bao giờ làm sai lệch nội dung phương án.
+     */
+    function prepareQuestionInstance(rawQuestion, shuffleOptions = false) {
+      const indexedOptions = rawQuestion.options.map((text, idx) => ({
+        text,
+        isCorrect: idx === rawQuestion.answer
+      }));
+
+      if (!shuffleOptions) {
+        return {
+          ...rawQuestion,
+          preparedOptions: indexedOptions,
+          correctIndex: rawQuestion.answer
+        };
+      }
+
+      const hasLetterReference = indexedOptions.some(opt =>
+        /(cả\s*(a|b|c|3|ba)|đáp\s*án\s*(a|b|c|d)|không\s*có\s*đáp\s*án)/i.test(opt.text)
+      );
+
+      if (hasLetterReference) {
+        return {
+          ...rawQuestion,
+          preparedOptions: indexedOptions,
+          correctIndex: rawQuestion.answer
+        };
+      }
+
+      const shuffledOpts = fisherYatesShuffle(indexedOptions);
+      const newCorrectIndex = shuffledOpts.findIndex(opt => opt.isCorrect);
+
+      return {
+        ...rawQuestion,
+        preparedOptions: shuffledOpts,
+        correctIndex: newCorrectIndex
+      };
+    }
+
+    // =========================================================================
+    // 3. QUẢN LÝ TRẠNG THÁI ỨNG DỤNG (STATE MANAGEMENT)
+    // =========================================================================
+    let currentAppMode = "practice"; // 'practice' | 'exam'
+
+    const practiceState = {
+      orderedBank: [...QUESTIONS_BANK], // Giữ thứ tự ngân hàng (có thể đảo)
+      filteredQuestions: [],            // Danh sách sau khi lọc chương/trạng thái/tìm kiếm
+      currentIndex: 0,
+      layout: "single",                 // 'single' | 'list'
+      userAnswers: {},                  // { [questionId]: { selectedIdx, isCorrect } }
+      isCustomWrongMode: false,
+      customWrongIds: new Set(),
+      mobileFiltersOpen: false
+    };
+
+    const examState = {
+      status: "setup",                  // 'setup' | 'active' | 'result'
+      configCount: 40,
+      configMinutes: 45,
+      attemptNumber: 0,
+      questions: [],
+      nextPreShuffledBank: fisherYatesShuffle(QUESTIONS_BANK), // Tự động đảo sẵn cho lượt tiếp theo
+      currentIndex: 0,
+      userAnswers: {},                  // { [questionId]: selectedOptionIndex }
+      flaggedIds: new Set(),
+      secondsRemaining: 45 * 60,
+      timerInterval: null,
+      elapsedSeconds: 0,
+      reviewFilter: "wrong_or_blank",
+      lastWrongIds: []
+    };
+
+    let pendingModalAction = null;
+
+    // =========================================================================
+    // 4. KHỞI TẠO GIAO DIỆN SÁNG/TỐI & THÔNG BÁO TOAST
+    // =========================================================================
+    function initTheme() {
+      const savedTheme = localStorage.getItem("ktct_100_theme");
+      if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+      } else {
+        document.documentElement.classList.remove("dark");
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle("dark");
+      localStorage.setItem("ktct_100_theme", isDark ? "dark" : "light");
+    }
+
+    function toggleMobileFilters() {
+      practiceState.mobileFiltersOpen = !practiceState.mobileFiltersOpen;
+      const bodyEl = document.getElementById("practiceFilterBody");
+      const chevronEl = document.getElementById("mobileFilterChevron");
+      if (practiceState.mobileFiltersOpen) {
+        bodyEl.classList.remove("hidden");
+        chevronEl.style.transform = "rotate(180deg)";
+      } else {
+        bodyEl.classList.add("hidden");
+        chevronEl.style.transform = "rotate(0deg)";
+      }
+    }
+
+    function showToast(message, icon = "🔀") {
+      const toast = document.getElementById("toastNotification");
+      document.getElementById("toastIcon").textContent = icon;
+      document.getElementById("toastText").textContent = message;
+      toast.classList.remove("hidden");
+      toast.classList.add("flex");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("flex");
+      }, 3000);
+    }
+
+    // =========================================================================
+    // 5. CHUYỂN ĐỔI GIỮA CHẾ ĐỘ ÔN TẬP VÀ MÔ PHỎNG THI THẬT
+    // =========================================================================
+    function requestSwitchMode(targetMode) {
+      if (targetMode === currentAppMode) return;
+
+      if (currentAppMode === "exam" && examState.status === "active") {
+        openCustomModal(
+          "Đang trong giờ làm bài thi",
+          "Bạn đang làm bài thi mô phỏng. Nếu chuyển sang chế độ Ôn tập, bài thi hiện tại sẽ bị hủy. Bạn có chắc chắn muốn thoát phòng thi?",
+          () => {
+            stopExamTimer();
+            examState.status = "setup";
+            applySwitchMode(targetMode);
+          }
+        );
+        return;
+      }
+      applySwitchMode(targetMode);
+    }
+
+    function applySwitchMode(targetMode) {
+      currentAppMode = targetMode;
+      const btnPractice = document.getElementById("btnModePractice");
+      const btnExam = document.getElementById("btnModeExam");
+      const secPractice = document.getElementById("practiceSection");
+      const secExam = document.getElementById("examSection");
+
+      if (targetMode === "practice") {
+        btnPractice.className = "px-2.5 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-xs";
+        btnExam.className = "px-2.5 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white";
+        secPractice.classList.remove("hidden");
+        secExam.classList.add("hidden");
+        renderPracticeView();
+      } else {
+        btnExam.className = "px-2.5 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-xs";
+        btnPractice.className = "px-2.5 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white";
+        secExam.classList.remove("hidden");
+        secPractice.classList.add("hidden");
+        updateExamSubViews();
+      }
+    }
+
+    // =========================================================================
+    // 6. LOGIC CHẾ ĐỘ ÔN TẬP (PRACTICE MODE)
+    // =========================================================================
+    function onPracticeFilterChange() {
+      practiceState.isCustomWrongMode = false;
+      practiceState.customWrongIds.clear();
+      applyPracticeFilters(true);
+    }
+
+    function clearPracticeSearch() {
+      document.getElementById("practiceSearchInput").value = "";
+      applyPracticeFilters(true);
+    }
+
+    function setPracticeLayout(layoutMode) {
+      practiceState.layout = layoutMode;
+      const btnSingle = document.getElementById("btnLayoutSingle");
+      const btnList = document.getElementById("btnLayoutList");
+
+      if (layoutMode === "single") {
+        btnSingle.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-xs transition-all";
+        btnList.className = "px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all";
+      } else {
+        btnList.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-xs transition-all";
+        btnSingle.className = "px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all";
+      }
+      renderPracticeView();
+    }
+
+    function rebuildPracticePool(resetAnswers = false) {
+      if (resetAnswers) {
+        practiceState.userAnswers = {};
+      }
+      applyPracticeFilters(true);
+    }
+
+    function shufflePracticeQuestions() {
+      practiceState.orderedBank = fisherYatesShuffle(practiceState.orderedBank);
+      applyPracticeFilters(true);
+      showToast("Đã xáo trộn thứ tự các câu hỏi ôn tập!", "🔀");
+    }
+
+    function resetAllPracticeProgress() {
+      openCustomModal(
+        "Làm lại từ đầu",
+        "Bạn có muốn xóa toàn bộ kết quả đã chọn trong chế độ Ôn tập để luyện lại từ đầu không?",
+        () => {
+          practiceState.isCustomWrongMode = false;
+          practiceState.customWrongIds.clear();
+          practiceState.orderedBank = [...QUESTIONS_BANK];
+          practiceState.userAnswers = {};
+          document.getElementById("chapterFilter").value = "ALL";
+          document.getElementById("statusFilter").value = "ALL";
+          document.getElementById("practiceSearchInput").value = "";
+          applyPracticeFilters(true);
+          showToast("Đã đặt lại toàn bộ 100 câu hỏi ôn tập!", "↺");
+        }
+      );
+    }
+
+    function applyPracticeFilters(resetIndex = false) {
+      const chapterVal = document.getElementById("chapterFilter").value;
+      const statusVal = document.getElementById("statusFilter").value;
+      const searchInput = document.getElementById("practiceSearchInput");
+      const keyword = searchInput.value.trim().toLowerCase();
+      const shuffleOpts = document.getElementById("practiceShuffleOptions").checked;
+
+      const mobileTag = document.getElementById("mobileActiveChapterTag");
+      if (mobileTag) {
+        mobileTag.textContent = practiceState.isCustomWrongMode
+          ? "Câu sai"
+          : (chapterVal === "ALL" ? "Tất cả" : chapterVal);
+      }
+
+      document.getElementById("btnClearSearch").classList.toggle("hidden", keyword.length === 0);
+
+      const filteredRaw = practiceState.orderedBank.filter(q => {
+        if (practiceState.isCustomWrongMode && !practiceState.customWrongIds.has(q.id)) {
+          return false;
+        }
+        if (!practiceState.isCustomWrongMode && chapterVal !== "ALL" && q.chapter !== chapterVal) {
+          return false;
+        }
+
+        const record = practiceState.userAnswers[q.id];
+        if (statusVal === "UNANSWERED" && record !== undefined) return false;
+        if (statusVal === "WRONG" && (!record || record.isCorrect)) return false;
+        if (statusVal === "CORRECT" && (!record || !record.isCorrect)) return false;
+
+        if (keyword.length > 0) {
+          const inQuestion = q.question.toLowerCase().includes(keyword);
+          const inOptions = q.options.some(opt => opt.toLowerCase().includes(keyword));
+          const inId = String(q.id) === keyword;
+          if (!inQuestion && !inOptions && !inId) return false;
+        }
+
+        return true;
+      });
+
+      practiceState.filteredQuestions = filteredRaw.map(q => prepareQuestionInstance(q, shuffleOpts));
+
+      if (resetIndex || practiceState.currentIndex >= practiceState.filteredQuestions.length) {
+        practiceState.currentIndex = 0;
+      }
+
+      renderPracticeView();
+    }
+
+    function selectPracticeOption(questionId, optionIdx) {
+      // Khóa ngay sau khi đã chọn 1 đáp án
+      if (practiceState.userAnswers[questionId] !== undefined) return;
+
+      const qInstance = practiceState.filteredQuestions.find(item => item.id === questionId);
+      if (!qInstance) return;
+
+      const isCorrect = optionIdx === qInstance.correctIndex;
+      practiceState.userAnswers[questionId] = {
+        selectedText: qInstance.preparedOptions[optionIdx].text,
+        selectedIdx: optionIdx,
+        isCorrect
+      };
+
+      renderPracticeView();
+    }
+
+    function navigatePractice(delta) {
+      const nextIdx = practiceState.currentIndex + delta;
+      if (nextIdx >= 0 && nextIdx < practiceState.filteredQuestions.length) {
+        practiceState.currentIndex = nextIdx;
+        renderPracticeView();
+      }
+    }
+
+    function jumpToPracticeQuestion(idx) {
+      practiceState.currentIndex = idx;
+      renderPracticeView();
+    }
+
+    function renderQuestionCardMarkup(qInstance, displayOrderNum, totalFilteredCount, isSingleView) {
+      const record = practiceState.userAnswers[qInstance.id];
+      const isAnswered = record !== undefined;
+
+      // Tìm index tương ứng trong preparedOptions nếu người dùng đã chọn trước đó
+      let chosenIdx = -1;
+      if (isAnswered) {
+        chosenIdx = qInstance.preparedOptions.findIndex(opt => opt.text === record.selectedText);
+        if (chosenIdx === -1) chosenIdx = record.selectedIdx;
+      }
+
+      const optionsHtml = qInstance.preparedOptions.map((opt, idx) => {
+        let btnClass = "border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/50 hover:border-indigo-400 hover:bg-indigo-50/40 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 cursor-pointer";
+        let badgeClass = "bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-600";
+        let statusTag = "";
+
+        if (isAnswered) {
+          if (idx === qInstance.correctIndex) {
+            btnClass = "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-950 dark:text-emerald-100 ring-2 ring-emerald-500/20 cursor-default";
+            badgeClass = "bg-emerald-600 text-white border-emerald-600";
+            statusTag = `<span class="ml-auto shrink-0 px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-600 text-white">✓ Đáp án đúng</span>`;
+          } else if (idx === chosenIdx) {
+            btnClass = "border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-950 dark:text-rose-100 ring-2 ring-rose-500/20 cursor-default";
+            badgeClass = "bg-rose-600 text-white border-rose-600";
+            statusTag = `<span class="ml-auto shrink-0 px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-600 text-white">✕ Bạn chọn</span>`;
+          } else {
+            btnClass = "border-slate-200 dark:border-slate-800 bg-slate-50/30 dark:bg-slate-800/20 text-slate-400 dark:text-slate-500 opacity-75 cursor-default";
+          }
+        }
+
+        return `
+          <button type="button" onclick="selectPracticeOption(${qInstance.id}, ${idx})" ${isAnswered ? "disabled" : ""}
+            class="w-full text-left p-3.5 sm:p-4 rounded-xl border-2 transition-all flex items-center gap-3.5 ${btnClass}">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm shrink-0 transition-colors ${badgeClass}">
+              ${OPTION_LABELS[idx]}
+            </span>
+            <span class="text-sm sm:text-base font-medium leading-snug flex-1">${opt.text}</span>
+            ${statusTag}
+          </button>
+        `;
+      }).join("");
+
+      const explanationHtml = isAnswered ? `
+        <div class="mt-5 p-4 sm:p-5 rounded-xl border ${record.isCorrect
+          ? "bg-emerald-50/90 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800"
+          : "bg-rose-50/80 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800"} animate-fade-in">
+          <div class="flex items-center gap-2 font-extrabold text-sm mb-1.5 ${record.isCorrect
+            ? "text-emerald-800 dark:text-emerald-300"
+            : "text-rose-800 dark:text-rose-300"}">
+            <span>${record.isCorrect
+              ? "🎉 Chính xác!"
+              : "❌ Sai rồi — Đáp án đúng là " + OPTION_LABELS[qInstance.correctIndex]}</span>
+          </div>
+          <p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+            <strong>Giải thích chi tiết:</strong> ${qInstance.explanation}
+          </p>
+        </div>
+      ` : "";
+
+      const customBadge = practiceState.isCustomWrongMode
+        ? `<span class="px-2.5 py-1 rounded-lg bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300 text-xs font-bold">🎯 Luyện câu sai</span>`
+        : "";
+
+      return `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-lg bg-indigo-600 text-white text-xs font-bold">
+              ${isSingleView ? `Câu ${displayOrderNum} / ${totalFilteredCount}` : `Câu #${displayOrderNum}`}
+            </span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold">
+              ${qInstance.chapter}
+            </span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-xs font-medium">
+              Mã câu: #${qInstance.id}
+            </span>
+            ${customBadge}
+          </div>
+          <span class="text-xs font-semibold ${isAnswered ? (record.isCorrect ? "text-emerald-600 dark:text-emerald-400" : "text-rose-600 dark:text-rose-400") : "text-slate-400"}">
+            ${isAnswered ? (record.isCorrect ? "✓ Đã trả lời đúng" : "✕ Đã trả lời sai") : "Chọn 1 đáp án"}
+          </span>
+        </div>
+
+        <h2 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed mb-5">
+          ${qInstance.question}
+        </h2>
+
+        <div class="space-y-3">
+          ${optionsHtml}
+        </div>
+
+        ${explanationHtml}
+      `;
+    }
+
+    function renderPracticeView() {
+      // Cập nhật thanh tiến độ tổng thể trên toàn bộ 100 câu
+      const totalBank = QUESTIONS_BANK.length;
+      const allRecords = Object.values(practiceState.userAnswers);
+      const answeredTotal = allRecords.length;
+      const correctTotal = allRecords.filter(r => r.isCorrect).length;
+      const wrongTotal = answeredTotal - correctTotal;
+
+      const progressPct = Math.round((answeredTotal / totalBank) * 100);
+      const accuracyPct = answeredTotal > 0 ? Math.round((correctTotal / answeredTotal) * 100) : 0;
+
+      document.getElementById("practiceProgressText").textContent = `${answeredTotal}/${totalBank}`;
+      document.getElementById("practiceCorrectCount").textContent = correctTotal;
+      document.getElementById("practiceWrongCount").textContent = wrongTotal;
+      document.getElementById("practiceAccuracyText").textContent = `Chính xác: ${accuracyPct}%`;
+      document.getElementById("practiceProgressBar").style.width = `${progressPct}%`;
+
+      const filtered = practiceState.filteredQuestions;
+      const singleLayoutEl = document.getElementById("practiceSingleLayout");
+      const listLayoutEl = document.getElementById("practiceListLayout");
+
+      if (practiceState.layout === "single") {
+        singleLayoutEl.classList.remove("hidden");
+        listLayoutEl.classList.add("hidden");
+
+        document.getElementById("practiceGridCount").textContent = filtered.length;
+        const mobileCounterEl = document.getElementById("mobilePracticeCounter");
+
+        if (filtered.length === 0) {
+          document.getElementById("practiceQuestionCard").innerHTML = `
+            <div class="text-center py-10 space-y-3">
+              <div class="text-4xl">🔎</div>
+              <h3 class="font-bold text-base sm:text-lg text-slate-800 dark:text-slate-200">Không tìm thấy câu hỏi phù hợp</h3>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Hãy thử xóa từ khóa tìm kiếm hoặc đổi bộ lọc trạng thái / chương.</p>
+            </div>
+          `;
+          document.getElementById("practiceGrid").innerHTML = "";
+          if (mobileCounterEl) mobileCounterEl.textContent = "0 / 0";
+          document.getElementById("btnPracticePrev").disabled = true;
+          document.getElementById("btnPracticeNext").disabled = true;
+          return;
+        }
+
+        if (mobileCounterEl) {
+          mobileCounterEl.textContent = `${practiceState.currentIndex + 1} / ${filtered.length}`;
+        }
+
+        const currentQ = filtered[practiceState.currentIndex];
+        document.getElementById("practiceQuestionCard").innerHTML = renderQuestionCardMarkup(
+          currentQ,
+          practiceState.currentIndex + 1,
+          filtered.length,
+          true
+        );
+
+        document.getElementById("btnPracticePrev").disabled = practiceState.currentIndex === 0;
+        document.getElementById("btnPracticeNext").disabled = practiceState.currentIndex === filtered.length - 1;
+
+        // Render lưới điều hướng
+        document.getElementById("practiceGrid").innerHTML = filtered.map((item, idx) => {
+          const rec = practiceState.userAnswers[item.id];
+          const isCurrent = idx === practiceState.currentIndex;
+          let cellClass = "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700";
+
+          if (rec !== undefined) {
+            cellClass = rec.isCorrect
+              ? "bg-emerald-500 text-white font-bold"
+              : "bg-rose-500 text-white font-bold";
+          }
+          if (isCurrent) {
+            cellClass += " ring-2 ring-indigo-500 ring-offset-2 dark:ring-offset-slate-900";
+          }
+
+          return `
+            <button type="button" onclick="jumpToPracticeQuestion(${idx})"
+              class="h-9 rounded-lg text-xs font-semibold transition-all flex items-center justify-center ${cellClass}">
+              ${idx + 1}
+            </button>
+          `;
+        }).join("");
+
+      } else {
+        // Chế độ danh sách tất cả câu
+        singleLayoutEl.classList.add("hidden");
+        listLayoutEl.classList.remove("hidden");
+
+        if (filtered.length === 0) {
+          listLayoutEl.innerHTML = `
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-10 text-center space-y-2">
+              <div class="text-4xl">🔎</div>
+              <h3 class="font-bold text-lg text-slate-800 dark:text-slate-200">Không tìm thấy câu hỏi phù hợp</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400">Hãy thử thay đổi bộ lọc hoặc từ khóa tìm kiếm.</p>
+            </div>
+          `;
+          return;
+        }
+
+        listLayoutEl.innerHTML = filtered.map((item, idx) => `
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-xs">
+            ${renderQuestionCardMarkup(item, idx + 1, filtered.length, false)}
+          </div>
+        `).join("");
+      }
+    }
+
+    // =========================================================================
+    // 7. LOGIC CHẾ ĐỘ MÔ PHỎNG THI THẬT (EXAM SIMULATION MODE)
+    // =========================================================================
+    function selectExamConfig(type, value) {
+      if (type === "count") {
+        examState.configCount = value;
+        document.querySelectorAll(".exam-count-btn").forEach(btn => {
+          const isSelected = Number(btn.dataset.count) === value;
+          btn.className = isSelected
+            ? "exam-count-btn p-3.5 rounded-xl border-2 border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 text-center transition-all"
+            : "exam-count-btn p-3.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center transition-all hover:border-indigo-400";
+        });
+        // Tự động gợi ý thời gian chuẩn tương ứng
+        if (value === 20) selectExamConfig("time", 25);
+        if (value === 40) selectExamConfig("time", 45);
+        if (value === 60) selectExamConfig("time", 60);
+        if (value === 100) selectExamConfig("time", 90);
+      } else if (type === "time") {
+        examState.configMinutes = value;
+        document.querySelectorAll(".exam-time-btn").forEach(btn => {
+          const isSelected = Number(btn.dataset.time) === value;
+          btn.className = isSelected
+            ? "exam-time-btn p-3.5 rounded-xl border-2 border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 text-center transition-all"
+            : "exam-time-btn p-3.5 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center transition-all hover:border-indigo-400";
+        });
+      }
+    }
+
+    function updateExamSubViews() {
+      document.getElementById("examSetupView").classList.toggle("hidden", examState.status !== "setup");
+      document.getElementById("examActiveView").classList.toggle("hidden", examState.status !== "active");
+      document.getElementById("examResultView").classList.toggle("hidden", examState.status !== "result");
+    }
+
+    function startNewExam() {
+      examState.attemptNumber += 1;
+      const shuffleOpts = document.getElementById("examShuffleOptions").checked;
+
+      // Sử dụng bộ ngân hàng đã được xáo trộn sẵn (hoặc xáo trộn mới ngay lúc bắt đầu)
+      const basePool = fisherYatesShuffle(examState.nextPreShuffledBank).slice(0, examState.configCount);
+      examState.questions = basePool.map(q => prepareQuestionInstance(q, shuffleOpts));
+      examState.currentIndex = 0;
+      examState.userAnswers = {};
+      examState.flaggedIds = new Set();
+      examState.secondsRemaining = examState.configMinutes * 60;
+      examState.status = "active";
+
+      document.getElementById("examAttemptBadge").textContent = `Đề thi #${examState.attemptNumber} (${examState.questions.length} câu • Đã đảo)`;
+      document.getElementById("examTotalCount").textContent = examState.questions.length;
+
+      updateExamSubViews();
+      renderExamActiveView();
+      startExamTimer();
+    }
+
+    function retakeShuffledExam() {
+      startNewExam();
+      showToast(`Đã tạo đề thi #${examState.attemptNumber} với thứ tự câu hỏi mới hoàn toàn!`, "🔀");
+    }
+
+    function backToExamSetup() {
+      stopExamTimer();
+      examState.status = "setup";
+      updateExamSubViews();
+    }
+
+    function startExamTimer() {
+      stopExamTimer();
+      updateTimerDisplay();
+      examState.timerInterval = setInterval(() => {
+        examState.secondsRemaining -= 1;
+        updateTimerDisplay();
+
+        if (examState.secondsRemaining <= 0) {
+          stopExamTimer();
+          showToast("Hết giờ làm bài! Hệ thống tự động nộp bài và chấm điểm.", "⏰");
+          submitExam();
+        }
+      }, 1000);
+    }
+
+    function stopExamTimer() {
+      if (examState.timerInterval) {
+        clearInterval(examState.timerInterval);
+        examState.timerInterval = null;
+      }
+    }
+
+    function updateTimerDisplay() {
+      const mins = Math.floor(Math.max(0, examState.secondsRemaining) / 60);
+      const secs = Math.max(0, examState.secondsRemaining) % 60;
+      const formatted = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+      const displayEl = document.getElementById("examTimerDisplay");
+      const boxEl = document.getElementById("examTimerBox");
+      displayEl.textContent = formatted;
+
+      // Cảnh báo đỏ khi còn dưới 5 phút (300 giây)
+      if (examState.secondsRemaining <= 300) {
+        boxEl.className = "flex items-center gap-2 px-4 py-2 rounded-xl bg-rose-100 dark:bg-rose-950 border border-rose-300 dark:border-rose-800 font-mono font-extrabold text-base sm:text-lg text-rose-700 dark:text-rose-300 animate-pulse";
+      } else {
+        boxEl.className = "flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono font-extrabold text-base sm:text-lg text-slate-900 dark:text-white";
+      }
+    }
+
+    function selectExamOption(optionIdx) {
+      const q = examState.questions[examState.currentIndex];
+      if (!q) return;
+      examState.userAnswers[q.id] = optionIdx;
+      renderExamActiveView();
+    }
+
+    function navigateExam(delta) {
+      const nextIdx = examState.currentIndex + delta;
+      if (nextIdx >= 0 && nextIdx < examState.questions.length) {
+        examState.currentIndex = nextIdx;
+        renderExamActiveView();
+      }
+    }
+
+    function jumpToExamQuestion(idx) {
+      examState.currentIndex = idx;
+      renderExamActiveView();
+    }
+
+    function toggleExamFlag() {
+      const q = examState.questions[examState.currentIndex];
+      if (!q) return;
+      if (examState.flaggedIds.has(q.id)) {
+        examState.flaggedIds.delete(q.id);
+      } else {
+        examState.flaggedIds.add(q.id);
+      }
+      renderExamActiveView();
+    }
+
+    function renderExamActiveView() {
+      const total = examState.questions.length;
+      const currentQ = examState.questions[examState.currentIndex];
+      const chosenIdx = examState.userAnswers[currentQ.id];
+      const isFlagged = examState.flaggedIds.has(currentQ.id);
+
+      const answeredCount = Object.keys(examState.userAnswers).length;
+      document.getElementById("examAnsweredCount").textContent = answeredCount;
+      document.getElementById("examFlaggedCountText").textContent = `${examState.flaggedIds.size} cắm cờ`;
+
+      const flagBtn = document.getElementById("btnExamFlag");
+      const flagText = document.getElementById("btnExamFlagText");
+      if (isFlagged) {
+        flagBtn.className = "justify-center px-2.5 sm:px-4 py-3 sm:py-2.5 rounded-xl border-2 border-amber-400 bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5";
+        flagText.textContent = "Đã cắm cờ";
+      } else {
+        flagBtn.className = "justify-center px-2.5 sm:px-4 py-3 sm:py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5";
+        flagText.textContent = "Cắm cờ";
+      }
+
+      const optionsHtml = currentQ.preparedOptions.map((opt, idx) => {
+        const isSelected = chosenIdx === idx;
+        const btnClass = isSelected
+          ? "border-indigo-600 bg-indigo-50/85 dark:bg-indigo-950/60 text-indigo-950 dark:text-indigo-100 ring-2 ring-indigo-500/20"
+          : "border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-800/40 hover:border-indigo-400 hover:bg-slate-100/70 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100";
+        const badgeClass = isSelected
+          ? "bg-indigo-600 text-white border-indigo-600"
+          : "bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-600";
+
+        return `
+          <button type="button" onclick="selectExamOption(${idx})"
+            class="w-full text-left p-3.5 sm:p-4 rounded-xl border-2 transition-all flex items-center gap-3.5 cursor-pointer ${btnClass}">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm shrink-0 transition-colors ${badgeClass}">
+              ${OPTION_LABELS[idx]}
+            </span>
+            <span class="text-sm sm:text-base font-medium leading-snug flex-1">${opt.text}</span>
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("examQuestionCard").innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1 rounded-lg bg-indigo-600 text-white text-xs font-bold">
+              Câu ${examState.currentIndex + 1} / ${total}
+            </span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold">
+              ${currentQ.chapter}
+            </span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-xs font-medium">
+              Mã câu: #${currentQ.id}
+            </span>
+          </div>
+          ${isFlagged ? `<span class="px-2.5 py-1 rounded-lg bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 text-xs font-bold">🚩 Đang cắm cờ</span>` : ""}
+        </div>
+
+        <h2 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed mb-5">
+          ${currentQ.question}
+        </h2>
+
+        <div class="space-y-3">
+          ${optionsHtml}
+        </div>
+      `;
+
+      document.getElementById("btnExamPrev").disabled = examState.currentIndex === 0;
+      document.getElementById("btnExamNext").disabled = examState.currentIndex === total - 1;
+
+      const navGrid = document.getElementById("examNavigatorGrid");
+      navGrid.innerHTML = examState.questions.map((item, idx) => {
+        const hasAns = examState.userAnswers[item.id] !== undefined;
+        const flagged = examState.flaggedIds.has(item.id);
+        const isCurrent = idx === examState.currentIndex;
+
+        let cellStyle = "bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-indigo-400";
+        if (hasAns) {
+          cellStyle = "bg-indigo-600 text-white font-bold border border-indigo-600";
+        }
+        if (isCurrent) {
+          cellStyle += " ring-2 ring-indigo-500 ring-offset-2 dark:ring-offset-slate-900";
+        }
+
+        const flagDot = flagged
+          ? `<span class="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-amber-400 border-2 border-white dark:border-slate-900"></span>`
+          : "";
+
+        return `
+          <button type="button" onclick="jumpToExamQuestion(${idx})"
+            class="relative h-9 rounded-lg text-xs font-semibold transition-all flex items-center justify-center ${cellStyle}">
+            ${idx + 1}
+            ${flagDot}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function openSubmitConfirmModal() {
+      const total = examState.questions.length;
+      const answered = Object.keys(examState.userAnswers).length;
+      const unanswered = total - answered;
+
+      const msg = unanswered > 0
+        ? `Cảnh báo: Bạn mới hoàn thành ${answered}/${total} câu, vẫn còn ${unanswered} câu bỏ trống chưa chọn đáp án. Bạn có chắc chắn muốn nộp bài ngay bây giờ?`
+        : `Bạn đã chọn đáp án cho tất cả ${total}/${total} câu hỏi. Xác nhận nộp bài để chấm điểm và xem chi tiết lỗi sai?`;
+
+      openCustomModal("Xác nhận nộp bài thi", msg, () => {
+        submitExam();
+      });
+    }
+
+    function submitExam() {
+      stopExamTimer();
+      const totalSecondsAllowed = examState.configMinutes * 60;
+      examState.elapsedSeconds = Math.max(1, totalSecondsAllowed - examState.secondsRemaining);
+      examState.status = "result";
+
+      // Tự động đảo sẵn thứ tự bộ 100 câu cho lượt thi tiếp theo ngay khi nộp bài
+      examState.nextPreShuffledBank = fisherYatesShuffle(QUESTIONS_BANK);
+
+      let correct = 0;
+      let wrong = 0;
+      let unanswered = 0;
+      const wrongIds = [];
+
+      // Thống kê theo từng chương
+      const chapterStats = {
+        "Chương 2": { correct: 0, total: 0 },
+        "Chương 3": { correct: 0, total: 0 },
+        "Chương 4": { correct: 0, total: 0 },
+        "Chương 5": { correct: 0, total: 0 },
+        "Chương 6": { correct: 0, total: 0 }
+      };
+
+      examState.questions.forEach(q => {
+        if (chapterStats[q.chapter]) {
+          chapterStats[q.chapter].total += 1;
+        }
+        const ans = examState.userAnswers[q.id];
+        if (ans === undefined) {
+          unanswered++;
+          wrongIds.push(q.id);
+        } else if (ans === q.correctIndex) {
+          correct++;
+          if (chapterStats[q.chapter]) {
+            chapterStats[q.chapter].correct += 1;
+          }
+        } else {
+          wrong++;
+          wrongIds.push(q.id);
+        }
+      });
+
+      examState.lastWrongIds = wrongIds;
+
+      const total = examState.questions.length;
+      const score10 = ((correct / total) * 10).toFixed(2);
+      const accuracy = Math.round((correct / total) * 100);
+
+      let gradeText = "Cần ôn tập thêm";
+      if (score10 >= 9.0) gradeText = "Xuất sắc (A+)";
+      else if (score10 >= 8.0) gradeText = "Giỏi (A)";
+      else if (score10 >= 7.0) gradeText = "Khá (B)";
+      else if (score10 >= 5.5) gradeText = "Trung bình (C)";
+      else if (score10 >= 4.0) gradeText = "Đạt (D)";
+
+      const minsUsed = Math.floor(examState.elapsedSeconds / 60);
+      const secsUsed = examState.elapsedSeconds % 60;
+
+      document.getElementById("resScore10").textContent = score10;
+      document.getElementById("resGradeBadge").textContent = `Xếp loại: ${gradeText}`;
+      document.getElementById("resTimeTaken").textContent = `Thời gian hoàn thành: ${minsUsed} phút ${secsUsed} giây • Đề ${total} câu (Lượt #${examState.attemptNumber})`;
+      document.getElementById("resCorrectCount").textContent = correct;
+      document.getElementById("resWrongCount").textContent = wrong;
+      document.getElementById("resUnansweredCount").textContent = unanswered;
+      document.getElementById("resAccuracyPercent").textContent = `${accuracy}%`;
+
+      // Render thống kê từng chương
+      const chapterBreakEl = document.getElementById("resChapterBreakdown");
+      chapterBreakEl.innerHTML = Object.entries(chapterStats).map(([chapName, stat]) => {
+        const pct = stat.total > 0 ? Math.round((stat.correct / stat.total) * 100) : 0;
+        let barColor = "bg-emerald-500";
+        if (stat.total === 0) barColor = "bg-slate-400";
+        else if (pct < 50) barColor = "bg-rose-500";
+        else if (pct < 80) barColor = "bg-amber-500";
+
+        return `
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+            <div class="flex items-center justify-between text-xs font-bold text-slate-700 dark:text-slate-200">
+              <span>${chapName}</span>
+              <span>${stat.total > 0 ? `${stat.correct}/${stat.total} (${pct}%)` : "0 câu"}</span>
+            </div>
+            <div class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden mt-2">
+              <div class="h-full ${barColor} rounded-full" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const wrongAndBlankCount = wrong + unanswered;
+      const btnRetryWrong = document.getElementById("btnRetryWrongQuestions");
+      document.getElementById("btnRetryWrongText").textContent = `Luyện lại các câu vừa làm sai (${wrongAndBlankCount})`;
+      btnRetryWrong.disabled = wrongAndBlankCount === 0;
+      btnRetryWrong.classList.toggle("opacity-50", wrongAndBlankCount === 0);
+      btnRetryWrong.classList.toggle("cursor-not-allowed", wrongAndBlankCount === 0);
+
+      saveExamHistory({
+        date: new Date().toLocaleString("vi-VN"),
+        score10,
+        correct,
+        wrong,
+        unanswered,
+        total,
+        durationText: `${minsUsed}p ${secsUsed}s`
+      });
+
+      // Mặc định mở tab "Câu sai & Bỏ trống" nếu có lỗi sai
+      examState.reviewFilter = wrongAndBlankCount > 0 ? "wrong_or_blank" : "all";
+      updateExamSubViews();
+      renderExamReviewList();
+    }
+
+    function setReviewFilter(filterKey) {
+      examState.reviewFilter = filterKey;
+      renderExamReviewList();
+    }
+
+    function renderExamReviewList() {
+      document.querySelectorAll(".review-filter-btn").forEach(btn => {
+        const isActive = btn.dataset.filter === examState.reviewFilter;
+        if (isActive) {
+          btn.className = "review-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-xs transition-all";
+        } else {
+          btn.className = "review-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all";
+        }
+      });
+
+      const listEl = document.getElementById("examReviewList");
+      const filteredItems = examState.questions
+        .map((q, index) => ({ q, index }))
+        .filter(({ q }) => {
+          const ans = examState.userAnswers[q.id];
+          const isCorrect = ans === q.correctIndex;
+          const isFlagged = examState.flaggedIds.has(q.id);
+
+          if (examState.reviewFilter === "wrong_or_blank") return !isCorrect;
+          if (examState.reviewFilter === "correct") return isCorrect;
+          if (examState.reviewFilter === "flagged") return isFlagged;
+          return true;
+        });
+
+      if (filteredItems.length === 0) {
+        listEl.innerHTML = `
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 text-center">
+            <div class="text-3xl mb-2">🎉</div>
+            <p class="font-bold text-slate-800 dark:text-slate-200">Không có câu hỏi nào thuộc mục lọc này!</p>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Chuyển sang tab "Tất cả câu" để xem lại toàn bộ bài thi.</p>
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = filteredItems.map(({ q, index }) => {
+        const chosenIdx = examState.userAnswers[q.id];
+        const isUnanswered = chosenIdx === undefined;
+        const isCorrect = chosenIdx === q.correctIndex;
+        const isFlagged = examState.flaggedIds.has(q.id);
+
+        let statusBadge = "";
+        let borderLeftClass = "";
+        if (isCorrect) {
+          statusBadge = `<span class="px-2.5 py-1 rounded-lg bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-xs font-bold">✓ Làm đúng</span>`;
+          borderLeftClass = "border-l-4 border-l-emerald-500";
+        } else if (isUnanswered) {
+          statusBadge = `<span class="px-2.5 py-1 rounded-lg bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 text-xs font-bold">⚠️ Bỏ trống chưa làm</span>`;
+          borderLeftClass = "border-l-4 border-l-amber-500";
+        } else {
+          statusBadge = `<span class="px-2.5 py-1 rounded-lg bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300 text-xs font-bold">✕ Làm sai</span>`;
+          borderLeftClass = "border-l-4 border-l-rose-500";
+        }
+
+        const optionsHtml = q.preparedOptions.map((opt, optIdx) => {
+          let rowClass = "border-slate-200 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-800/30 text-slate-600 dark:text-slate-400";
+          let labelBadge = "bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border border-slate-300 dark:border-slate-600";
+          let textClass = "";
+          let tagHtml = "";
+
+          if (optIdx === q.correctIndex) {
+            rowClass = "border-emerald-500 bg-emerald-50/95 dark:bg-emerald-950/50 text-emerald-950 dark:text-emerald-100 font-bold";
+            labelBadge = "bg-emerald-600 text-white border-emerald-600";
+            tagHtml = `<span class="ml-auto shrink-0 px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-600 text-white">✓ Đáp án đúng</span>`;
+          } else if (optIdx === chosenIdx) {
+            rowClass = "border-rose-500 bg-rose-50/95 dark:bg-rose-950/50 text-rose-950 dark:text-rose-100 font-semibold";
+            labelBadge = "bg-rose-600 text-white border-rose-600";
+            textClass = "line-through decoration-rose-500/80";
+            tagHtml = `<span class="ml-auto shrink-0 px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-600 text-white">✕ Đáp án bạn chọn</span>`;
+          }
+
+          return `
+            <div class="p-3 rounded-xl border flex items-center gap-3 ${rowClass}">
+              <span class="w-7 h-7 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 ${labelBadge}">
+                ${OPTION_LABELS[optIdx]}
+              </span>
+              <span class="text-sm flex-1 ${textClass}">${opt.text}</span>
+              ${tagHtml}
+            </div>
+          `;
+        }).join("");
+
+        return `
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 ${borderLeftClass} p-5 sm:p-6 shadow-xs space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-800 dark:bg-slate-700 text-white text-xs font-bold">
+                  Câu ${index + 1}
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold">
+                  ${q.chapter}
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-xs">
+                  Mã câu: #${q.id}
+                </span>
+                ${isFlagged ? `<span class="px-2 py-1 rounded-lg bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 text-xs font-bold">🚩 Đã cắm cờ</span>` : ""}
+              </div>
+              ${statusBadge}
+            </div>
+
+            <h4 class="font-bold text-base text-slate-900 dark:text-white leading-relaxed">
+              ${q.question}
+            </h4>
+
+            <div class="space-y-2.5">
+              ${optionsHtml}
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+              <span class="font-bold text-indigo-600 dark:text-indigo-400">💡 Giải thích & Sửa lỗi:</span>
+              ${q.explanation}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function practiceWrongQuestions() {
+      if (!examState.lastWrongIds || examState.lastWrongIds.length === 0) return;
+      practiceState.isCustomWrongMode = true;
+      practiceState.customWrongIds = new Set(examState.lastWrongIds);
+
+      // Xóa trạng thái đã trả lời cũ của những câu sai này để người dùng làm lại từ đầu
+      examState.lastWrongIds.forEach(id => {
+        delete practiceState.userAnswers[id];
+      });
+
+      document.getElementById("statusFilter").value = "ALL";
+      document.getElementById("practiceSearchInput").value = "";
+      applyPracticeFilters(true);
+      applySwitchMode("practice");
+      showToast(`Đã nạp ${examState.lastWrongIds.length} câu sai/bỏ trống vào chế độ Ôn tập!`, "🎯");
+    }
+
+    // =========================================================================
+    // 8. QUẢN LÝ LỊCH SỬ LÀM BÀI (LOCALSTORAGE)
+    // =========================================================================
+    function getExamHistory() {
+      try {
+        return JSON.parse(localStorage.getItem("ktct_100_history") || "[]");
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveExamHistory(record) {
+      try {
+        const list = getExamHistory();
+        list.unshift(record);
+        localStorage.setItem("ktct_100_history", JSON.stringify(list.slice(0, 30)));
+      } catch (e) {
+        // Bỏ qua lỗi bộ nhớ
+      }
+    }
+
+    function openHistoryModal() {
+      const list = getExamHistory();
+      const container = document.getElementById("historyListContainer");
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-10 text-slate-500 dark:text-slate-400">
+            <div class="text-4xl mb-2">📭</div>
+            <p class="font-bold">Chưa có lịch sử bài thi nào</p>
+            <p class="text-xs mt-1">Chuyển sang tab "2. Mô phỏng Thi thật" và nộp bài để lưu điểm số.</p>
+          </div>
+        `;
+      } else {
+        container.innerHTML = list.map((item, i) => `
+          <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/50 flex items-center justify-between gap-4">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-sm text-slate-900 dark:text-white">Lần #${list.length - i} (Đề ${item.total} câu)</span>
+                <span class="text-xs text-slate-400">• ${item.date}</span>
+              </div>
+              <div class="text-xs text-slate-600 dark:text-slate-300 mt-1">
+                Đúng: <strong class="text-emerald-600 dark:text-emerald-400">${item.correct}</strong> |
+                Sai: <strong class="text-rose-600 dark:text-rose-400">${item.wrong}</strong> |
+                Bỏ trống: <strong>${item.unanswered}</strong> |
+                Thời gian: <strong>${item.durationText}</strong>
+              </div>
+            </div>
+            <div class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white font-extrabold text-base shrink-0">
+              ${item.score10} đ
+            </div>
+          </div>
+        `).join("");
+      }
+
+      const backdrop = document.getElementById("historyModalBackdrop");
+      backdrop.classList.remove("hidden");
+      backdrop.classList.add("flex");
+    }
+
+    function closeHistoryModal() {
+      const backdrop = document.getElementById("historyModalBackdrop");
+      backdrop.classList.add("hidden");
+      backdrop.classList.remove("flex");
+    }
+
+    function clearExamHistory() {
+      localStorage.removeItem("ktct_100_history");
+      openHistoryModal();
+    }
+
+    // =========================================================================
+    // 9. HỘP THOẠI XÁC NHẬN & PHÍM TẮT BÀN PHÍM
+    // =========================================================================
+    function openCustomModal(title, message, onConfirm) {
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalMessage").textContent = message;
+      pendingModalAction = onConfirm;
+
+      const backdrop = document.getElementById("customModalBackdrop");
+      backdrop.classList.remove("hidden");
+      backdrop.classList.add("flex");
+    }
+
+    function closeCustomModal() {
+      const backdrop = document.getElementById("customModalBackdrop");
+      backdrop.classList.add("hidden");
+      backdrop.classList.remove("flex");
+      pendingModalAction = null;
+    }
+
+    document.getElementById("modalConfirmBtn").addEventListener("click", () => {
+      const action = pendingModalAction;
+      closeCustomModal();
+      if (typeof action === "function") action();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") return;
+
+      const key = e.key.toUpperCase();
+      const keyMap = { "1": 0, "A": 0, "2": 1, "B": 1, "3": 2, "C": 2, "4": 3, "D": 3 };
+
+      if (currentAppMode === "practice" && practiceState.layout === "single") {
+        const currentQ = practiceState.filteredQuestions[practiceState.currentIndex];
+        if (currentQ && key in keyMap) {
+          selectPracticeOption(currentQ.id, keyMap[key]);
+        } else if (e.key === "ArrowLeft") {
+          navigatePractice(-1);
+        } else if (e.key === "ArrowRight") {
+          navigatePractice(1);
+        }
+      } else if (currentAppMode === "exam" && examState.status === "active") {
+        if (key in keyMap) {
+          selectExamOption(keyMap[key]);
+        } else if (e.key === "ArrowLeft") {
+          navigateExam(-1);
+        } else if (e.key === "ArrowRight") {
+          navigateExam(1);
+        }
+      }
+    });
+
+    window.addEventListener("DOMContentLoaded", () => {
+      initTheme();
+      applyPracticeFilters(true);
+    });
+  </script>
+</body>
+</html>
